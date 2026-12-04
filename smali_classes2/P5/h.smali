@@ -886,6 +886,8 @@
 
     move-result v0
 
+    const/4 v0, 0x1
+
     if-eqz v0, :cond_1
 
     if-eqz p0, :cond_1
