@@ -57,7 +57,30 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget v1, LO9/f;->module_name_pixel:I
+    const-string v1, "ro.product.odm.brand"
+
+    const-string v2, ""
+
+    invoke-static {v1, v2}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "POCO"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_redmi_200m
+
+    const v1, 0x7f1410fe
+
+    goto :goto_pixel_label
+
+    :cond_redmi_200m
+    const v1, 0x7f141100
+
+    :goto_pixel_label
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/module/entry/BaseModuleEntry;->createComponentDataItem([II)Lcom/android/camera/data/data/d;
 
@@ -172,5 +195,7 @@
     const/4 v2, 0x1
 
     :cond_1
+    const/4 v2, 0x1
+
     return v2
 .end method
