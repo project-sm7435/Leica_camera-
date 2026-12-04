@@ -73,13 +73,7 @@
 .method public support()Z
     .locals 0
 
-    sget-boolean p0, Lw7/b;->h:Z
-
-    sget-object p0, Lw7/b$b;->a:Lw7/b;
-
-    invoke-virtual {p0}, Lw7/b;->E1()Z
-
-    move-result p0
+    const/4 p0, 0x1
 
     return p0
 .end method
