@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static a:Z
+.field public static a:Z = false
 
 .field public static final b:LCc/c;
 
@@ -277,7 +277,7 @@
 
     invoke-static {v0, v1, v2, v3, v4}, LCc/b;->a(LCc/c;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string v1, "garnet_OLD"
+    const-string v1, "garnet"
 
     const-string v2, "houji"
 
@@ -289,7 +289,7 @@
 
     const-string v1, "manet"
 
-    const-string v2, "garnet"
+    const-string v2, "aurora"
 
     const-string v3, "sheng"
 

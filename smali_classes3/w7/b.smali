@@ -3292,7 +3292,7 @@
     goto :goto_1
 
     :sswitch_14
-    const-string v9, "garnet"
+    const-string v9, "aurora"
 
     invoke-virtual {v7, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
