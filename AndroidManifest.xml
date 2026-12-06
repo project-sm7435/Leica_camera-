@@ -124,7 +124,7 @@
                 <action android:name="android.intent.action.CAMERA_BUTTON"/>
             </intent-filter>
         </receiver>
-        <receiver android:exported="true" android:name="com.android.camera.PreloadReceiver">
+        <receiver android:enabled="false" android:exported="true" android:name="com.android.camera.PreloadReceiver">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>
             </intent-filter>
