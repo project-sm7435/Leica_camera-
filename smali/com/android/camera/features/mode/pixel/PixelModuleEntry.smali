@@ -92,10 +92,6 @@
 
     :goto_0
 
-    :cond_0
-    sget v1, LRh/e;->module_name_pixel:I
-
-    :goto_0
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/module/entry/BaseModuleEntry;->createComponentDataItem([II)Lcom/android/camera/data/data/d;
 
     move-result-object p0
