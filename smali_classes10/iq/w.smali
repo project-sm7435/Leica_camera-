@@ -589,6 +589,22 @@
 
     if-eq v6, v5, :cond_5
 
+    const v7, 0x2625a00
+
+    if-lt v6, v7, :cond_br_1080
+
+    const v6, 0x9896800
+
+    goto :cond_br_set
+
+    :cond_br_1080
+    const v7, 0xe4e1c0
+
+    if-lt v6, v7, :cond_br_set
+
+    const v6, 0x3938700
+
+    :cond_br_set
     invoke-virtual {p0, v6}, Landroid/media/MediaRecorder;->setVideoEncodingBitRate(I)V
 
     :cond_5
