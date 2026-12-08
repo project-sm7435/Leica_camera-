@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.WatermarkItemView android:id="@id/show_westcoast_item1" android:paddingTop="20.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:contentDescription="@string/hjp" app:a_j="true" app:b03="@drawable/ic_west_coast_princess" app:b54="@string/hjp" app:b81="@color/white" app:b82="@dimen/e7o" />
+    <com.android.camera.ui.WatermarkItemView android:id="@id/show_westcoast_item2" android:paddingTop="20.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:contentDescription="@string/hjq" app:a_j="false" app:b03="@drawable/ic_west_coast_queen" app:b54="@string/hjq" app:b81="@color/text_normal" app:b82="@dimen/e7o" />
+</LinearLayout>

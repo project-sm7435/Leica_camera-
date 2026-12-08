@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ish" parent="@style/ie8">
+        <item name="b3z">center</item>
+        <item name="b4h">fixed</item>
+    </style>
+</resources>

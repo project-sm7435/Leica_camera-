@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dfc">4.0dp</dimen>
+    <dimen name="dfe">18.0dp</dimen>
+    <dimen name="dff">40.0dp</dimen>
+    <dimen name="dfg">2.0dp</dimen>
+    <dimen name="dfi">2.0dp</dimen>
+    <dimen name="dfj">40.0dp</dimen>
+    <dimen name="dfk">20.0dp</dimen>
+    <dimen name="dfv">128.0dp</dimen>
+    <dimen name="dfw">4.0dp</dimen>
+</resources>

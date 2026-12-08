@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/cg_template_layout" android:layout_width="wrap_content" android:layout_height="@dimen/e68" android:layout_marginBottom="@dimen/e66"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:background="@drawable/bg_vv_feature" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingHorizontal="@dimen/e69">
+        <FrameLayout android:layout_gravity="center" android:id="@id/cg_template_image" android:layout_width="@dimen/e6_" android:layout_height="@dimen/e6_" android:layout_marginEnd="@dimen/e67">
+            <ImageView android:id="@id/cg_template_image_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/gnh" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/e6b" android:textColor="@color/white" android:ellipsize="marquee" android:layout_gravity="center" android:id="@id/cg_template_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/e6a" android:text="@string/gnh" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+    </LinearLayout>
+</FrameLayout>

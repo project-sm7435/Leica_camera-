@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="other">فوكۇسلاش تاماملاندى،%d دانە چىراي بايقالدى</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="other">تارتقان سۈرەت%dپارچە</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="other">ۋاقىت ئارىلىقى %d سېكۇنت</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="other">ۋاقتى %d مىنۇت</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="other">تېزلىكى %d ھەسسە</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="other">سىنلاش ۋاقتى %d سېكۇنت</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="other">%d ھەرپ كىرگۈزۈلدى</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="other">كۆپ بولغاندا %d ھەرپ كىرگۈزۈڭ</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="other">%d سېكۇنت</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="other">ئوخشاش بىر توردا ئەڭ كۆپ بولغاندا %d دانە كامېرانى قوللايدۇ</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="other">ئوخشاش بىر توردا ئەڭ كۆپ بولغاندا %d دانە تىڭشىغۇچنى قوللايدۇ</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="other">ئەڭ كۆپ بولغاندا %d دانە ئايرىشنى قوللايدۇ</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="other"><Data> كامېراغا ئۇلىنالمىدى، &lt;br> ئەپ &lt;font color=#FFCE16>&lt;b>%1$ds&lt;/b>&lt;/font> كېيىن چېكىنىدۇ، سەل تۇرۇپ سىناڭ.</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="other"><Data> ئۈسكۈنە تېمپىراتۇرىسى يۇقىرى، &lt;br> ئەپ &lt;font color=#FFCE16>&lt;b>%1$ds&lt;/b>&lt;/font> كېيىن چېكىنىدۇ، تارتقانلىرى ساقلاندى.</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="other"><Data>نۆۋەتتە كامېرا نەشرى بىلەن يانفون ماس كەلمەيدۇ، &lt;br>ئەپ&lt;font color=#FFCE16>&lt;b>%1$ds&lt;/b>&lt;/font>دىن كېيىن چېكىنىدۇ، بۇ نەشىرنى ئۆچۈىۋېتىپ ئىشلىتىڭ.</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="other">%1$d مىنۇت</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="other">%1$d سېكۇنت</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="other">تەتۈر ساناق %1$ds سېكۇنت تارتىش ئېچىلدى، ھەمدە رەسىمنى بۇ ئۈسكۈنىگە ئاپتوماتىك يوللايدۇ</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="other">%1$d تۈرنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="other">ئەڭ كۆپ بولغاندا%dنى ئالدىن تەڭشەشنى قوللايدۇ</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="other">%d دانىنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="other">%d دانىسى ئۆچۈرۈلدى</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="other">%d دانىسى كىرگۈزۈلدى</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="other">%dS</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="other">%1$s مىنۇت</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="other">ھەرىكەتلىك رەسىمگە تارتىۋاتىدۇ، كۆپ بولغاندا %d سېكۇنتنى قوللايدۇ</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="other">%d سېكۇنت سىنلاش</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="other">قايتۇرىۋېلىش(%dسېكۇنت)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="other">پەقەت %d شەخسىي تارتىشنى قوللايدۇ</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="other">%1$s پارچە</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="other">%d دانە ئۇسۇل ئەكىرىلدى</item>
+    </plurals>
+</resources>

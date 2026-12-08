@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/legendary_selector_root" android:background="@drawable/legendary_selected_camera_layout_bg" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/legendary_selector_view_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/cjh" android:textColor="@color/legend_selector_title" android:gravity="center" android:layout_gravity="center" android:id="@id/legendary_selector_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/cjf" />
+            <ImageView android:layout_gravity="end|center" android:id="@id/leica_information_image" android:visibility="gone" android:layout_width="@dimen/dx6" android:layout_height="@dimen/dx6" android:src="@drawable/ic_vector_information_lc" android:scaleType="center" android:contentDescription="@string/gs2" android:layout_marginStart="@dimen/dx5" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/legendary_selector_recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/cja" />
+        <TextView android:textSize="@dimen/cjg" android:textColor="@color/legend_selector_title_sub" android:gravity="center" android:layout_gravity="center" android:id="@id/legendary_selector_title_sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ciw" android:layout_marginBottom="@dimen/civ" />
+    </LinearLayout>
+</LinearLayout>

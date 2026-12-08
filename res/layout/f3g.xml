@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/result_media_view" android:background="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/foi" app:abe="parent" app:abi="parent" />
+    <ImageView android:id="@id/video_play_button" android:background="@drawable/shape_intent_done_play_bg" android:visibility="gone" android:layout_width="@dimen/cfr" android:layout_height="@dimen/cfr" android:src="@drawable/ic_intent_done_video_play" android:contentDescription="@string/fn9" app:aap="@id/result_media_view" app:aav="@id/result_media_view" app:abe="@id/result_media_view" app:abi="@id/result_media_view" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/result_live_photo_view_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:abe="parent" app:abi="parent">
+        <ImageView android:id="@id/result_image_view_livephoto_icon" android:padding="@dimen/cfp" android:visibility="gone" android:layout_width="@dimen/cfq" android:layout_height="@dimen/cfq" android:src="@drawable/ic_motionphoto" android:scaleType="center" android:contentDescription="@null" app:abe="parent" app:abi="parent" />
+        <com.android.camera.ui.TextureVideoView android:id="@id/result_live_photo_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/foi" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/bottom_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:abe="parent" app:abi="parent">
+        <FrameLayout android:layout_gravity="start|center" android:id="@id/retry_button" android:layout_width="@dimen/bq7" android:layout_height="@dimen/bq7" android:contentDescription="@string/h0e" android:layout_marginStart="@dimen/bp4">
+            <ImageView android:layout_gravity="center" android:id="@id/retry_bg" android:background="@drawable/shape_intent_done_action_bg" android:layout_width="@dimen/bp0" android:layout_height="@dimen/bp0" android:scaleType="center" android:contentDescription="@string/h0e" />
+            <ImageView android:layout_gravity="center" android:id="@id/retry_icon" android:layout_width="@dimen/bp0" android:layout_height="@dimen/bp0" android:src="@drawable/ic_intent_done_retry" android:scaleType="center" android:contentDescription="@string/h0e" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="end|center" android:id="@id/apply_button" android:layout_width="@dimen/bq7" android:layout_height="@dimen/bq7" android:contentDescription="@string/fn5" android:layout_marginEnd="@dimen/bp4">
+            <ImageView android:layout_gravity="center" android:id="@id/apply_bg" android:background="@drawable/shape_intent_done_action_bg" android:layout_width="@dimen/bp0" android:layout_height="@dimen/bp0" android:scaleType="center" android:contentDescription="@string/fn5" />
+            <ImageView android:layout_gravity="center" android:id="@id/apply_icon" android:layout_width="@dimen/bp0" android:layout_height="@dimen/bp0" android:src="@drawable/ic_intent_done_apply" android:scaleType="center" android:contentDescription="@string/fn5" />
+        </FrameLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

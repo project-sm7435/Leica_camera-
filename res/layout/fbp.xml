@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/cwm" android:textColor="?android:textColorAlertDialogListItem" android:gravity="center" android:id="@android:id/text1" android:background="?to" android:paddingTop="@dimen/cwp" android:paddingBottom="@dimen/cwp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/cwo" android:singleLine="false" android:fontFamily="@string/h1k" android:textDirection="locale" android:paddingStart="@dimen/cwn" android:paddingEnd="@dimen/cwn"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

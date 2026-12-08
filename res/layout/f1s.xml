@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/user_guide_item" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/clone_guide_texture_view_container" android:layout_width="@dimen/bv0" android:layout_height="@dimen/bux" android:layout_marginTop="@dimen/buy" android:layout_centerHorizontal="true" android:alpha="0.0" app:nd="@color/fullscreen_background" app:ng="10.0px" app:nh="0.0dp" app:aaq="@id/clone_guide_tips_container" app:ab9="parent" app:abc="parent" app:abi="parent" app:abk="packed">
+        <com.android.camera.videoplayer.ui.VideoPlayerView android:id="@id/clone_guide_texture_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/clone_guide_video_colver" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/clone_guide_photo_cover" />
+    </androidx.cardview.widget.CardView>
+    <LinearLayout android:orientation="vertical" android:id="@id/clone_guide_tips_container" android:layout_width="wrap_content" android:layout_height="@dimen/bv0" android:layout_marginTop="@dimen/buu" android:alpha="0.0" android:transformPivotX="0.0dp" android:transformPivotY="0.0dp" android:rotation="90.0" android:layoutDirection="ltr" app:aaq="@id/clone_guide_spacer_view" app:ab_="@id/clone_guide_texture_view_container" app:abh="@id/clone_guide_texture_view_container" app:abk="packed">
+        <TextView android:textSize="29.0dp" android:textColor="@color/white" android:id="@id/clone_guide_tv1" android:layout_width="@dimen/but" android:layout_height="wrap_content" android:text="@string/g8a" android:layoutDirection="locale" />
+        <TextView android:textSize="@dimen/buw" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/clone_guide_tv2" android:layout_width="@dimen/but" android:layout_height="wrap_content" android:text="@string/g8b" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:layoutDirection="locale" />
+        <ScrollView android:id="@id/clone_guide_tv3" android:layout_width="@dimen/but" android:layout_height="wrap_content" android:layout_marginTop="@dimen/buv">
+            <LinearLayout android:orientation="vertical" android:layout_width="@dimen/but" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/bus" android:textColor="@color/clone_guide_tip_color" android:id="@id/clone_guide_tip_tv1" android:layout_width="match_parent" android:layout_height="0.0px" android:text="@string/g84" android:layout_weight="1.0" android:lineSpacingExtra="2.0dp" android:layoutDirection="locale" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <View android:id="@id/clone_guide_spacer_view" android:layout_width="@dimen/bur" android:layout_height="@dimen/bur" app:ab9="parent" app:abh="@id/clone_guide_tips_container" app:abk="packed" />
+    <View android:id="@id/clone_guide_footer_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/buq" app:ab9="parent" app:abh="@id/clone_guide_spacer_view" />
+</androidx.constraintlayout.widget.ConstraintLayout>

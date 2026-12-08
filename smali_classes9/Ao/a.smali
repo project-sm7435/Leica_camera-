@@ -1,0 +1,94 @@
+.class public final LAo/a;
+.super Lsr/k;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u00020\u0001B\u0007\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u000e\u0010\u0004\u001a\u0008\u0012\u0004\u0012\u00020\u00060\u0005H\u0016J\u000e\u0010\u0007\u001a\u0008\u0012\u0004\u0012\u00020\u00080\u0005H\u0016\u00a8\u0006\t"
+    }
+    d2 = {
+        "Lcom/xiaomi/camera/mode/panorama/ui/top/PanoramaTopBarFragment;",
+        "Lcom/xiaomi/camera/ui/base/top/ui/topbar/TopBarFragment;",
+        "<init>",
+        "()V",
+        "defaultTopBarItems",
+        "",
+        "Lcom/xiaomi/camera/ui/base/top/ui/TopBarItemConfig;",
+        "defaultMenuItems",
+        "Lcom/xiaomi/camera/features/top/component/SettingsItemController;",
+        "mode-panorama_cnRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lsr/k;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ms()Ljava/util/List;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ldl/v;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Ldl/v;
+
+    invoke-static {p0}, LPw/I;->k(Landroidx/lifecycle/A;)Landroidx/lifecycle/t;
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/n;
+
+    move-result-object p0
+
+    const-string v2, "requireActivity(...)"
+
+    invoke-static {p0, v2}, Lwv/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/16 v2, 0xa6
+
+    invoke-direct {v0, v2, v1, p0}, Ldl/v;-><init>(ILandroidx/lifecycle/t;Landroidx/fragment/app/n;)V
+
+    invoke-static {v0}, LA8/O;->p(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final ns()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lnr/d;",
+            ">;"
+        }
+    .end annotation
+
+    sget-object p0, Lhv/u;->a:Lhv/u;
+
+    return-object p0
+.end method

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.CommonFunctionTip android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bi3" android:layout_marginStart="@dimen/efm" android:layout_marginEnd="@dimen/efm"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

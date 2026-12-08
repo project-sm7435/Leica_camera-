@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/vp_segment_item_root" android:focusable="false" android:layout_width="@dimen/ela" android:layout_height="@dimen/ela"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.NormalRoundView android:layout_gravity="center" android:id="@id/vp_segment_item_view" android:background="@color/vp_segment_item_bg" android:focusable="false" android:layout_width="@dimen/el0" android:layout_height="@dimen/el0" app:asf="@dimen/dwy">
+        <ImageView android:id="@id/dv_segment_cover" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+        <FrameLayout android:id="@id/vp_segment_item_content" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.android.camera.ui.ScrollTextview android:textSize="@dimen/ekz" android:textColor="@color/color_white" android:ellipsize="marquee" android:layout_gravity="center" android:id="@id/vp_segment_duration" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <ImageView android:id="@id/vp_long_item_selected_bg" android:background="@color/vp_preview_background_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:layout_gravity="center" android:id="@id/vp_long_item_selected_more" android:padding="@dimen/elb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_more_select" android:contentDescription="@null" />
+            <TextView android:textSize="@dimen/el3" android:layout_gravity="end|bottom" android:id="@id/vp_segment_index" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/el1" android:layout_marginEnd="@dimen/el2" />
+        </FrameLayout>
+    </com.android.camera.ui.NormalRoundView>
+    <ImageView android:id="@id/vp_item_selected_indicator" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" />
+</FrameLayout>

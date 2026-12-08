@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center|bottom" android:id="@id/menu_bottom_root" android:layout_width="match_parent" android:layout_height="@dimen/ee_"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/menu_footer_battery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ee8" app:aap="parent" app:ab9="parent" app:abe="parent" app:abi="parent" />
+    <TextView android:textSize="@dimen/ee9" android:textColor="@color/white_alpha_48" android:id="@id/menu_footer_battery_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ee8" app:aap="parent" app:abd="@id/menu_footer_battery" app:abi="parent" />
+    <TextView android:textSize="@dimen/eea" android:textColor="@color/white_alpha_48" android:id="@id/menu_footer_setting_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gb7" android:contentDescription="@string/gb7" android:layout_marginEnd="@dimen/eeb" app:aap="parent" app:aaw="@id/menu_footer_setting_img" app:abi="parent" />
+    <ImageView android:id="@id/menu_footer_setting_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vector_menu_setting_arrow" android:contentDescription="@string/gb7" android:layout_marginEnd="@dimen/ee8" app:aap="parent" app:aav="parent" app:abi="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

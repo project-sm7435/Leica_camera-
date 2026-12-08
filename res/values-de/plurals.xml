@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="one">Fokussiert, %d Gesicht gefunden</item>
+        <item quantity="other">Fokussiert, %d Gesichter gefunden</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="one">%d Foto in einer Serienaufnahme</item>
+        <item quantity="other">%d Fotos in einer Serienaufnahme</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="one">Intervall: %d Sekunde</item>
+        <item quantity="other">Intervall: %d Sekunden</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="one">Dauer: %d Minute</item>
+        <item quantity="other">Dauer: %d Minuten</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="one">Geschwindigkeit: %dX</item>
+        <item quantity="other">Geschwindigkeit: %dX</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="one">Länge: %d Sekunde</item>
+        <item quantity="other">Länge: %d Sekunden</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="one">%d Zeichen eingegeben.</item>
+        <item quantity="other">%d Zeichen eingegeben.</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="one">Gib bis zu %d Zeichen ein.</item>
+        <item quantity="other">Gib bis zu %d Zeichen ein.</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="one">%d Sek.</item>
+        <item quantity="other">%d Sek.</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="one">Du kannst bis zu %d Kamera mit dem gleichen Netzwerk verbinden</item>
+        <item quantity="other">Du kannst bis zu %d Kameras mit dem gleichen Netzwerk verbinden</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="one">Du kannst bis zu %d Monitor mit dem gleichen Netzwerk verbinden</item>
+        <item quantity="other">Du kannst bis zu %d Monitore mit dem gleichen Netzwerk verbinden</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="one">Du kannst bis zu %d Klon gleichzeitig erstellen.</item>
+        <item quantity="other">Du kannst bis zu %d Klone gleichzeitig erstellen.</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="one"><Data>Kamera kann nicht verbunden werden.&lt;br>Diese App wird in &lt;font color=#FFCE16>&lt;b>%1$d Sek.&lt;/b> geschlossen&lt;/font>. Warte danach eine oder zwei Minuten und versuche es erneut.</Data></item>
+        <item quantity="other"><Data>Kamera kann nicht verbunden werden.&lt;br>Diese App wird in &lt;font color=#FFCE16>&lt;b>%1$d Sek.&lt;/b> geschlossen&lt;/font>. Warte danach eine oder zwei Minuten und versuche es erneut.</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="one"><Data>Dieses Gerät ist gerade zu heiß.&lt;br>Die App wird in &lt;font color=#FFCE16>&lt;b>%1$d Sek.&lt;/b> geschlossen&lt;/font>. Der aktuelle Fortschritt wird automatisch gespeichert.</Data></item>
+        <item quantity="other"><Data>Dieses Gerät ist gerade zu heiß.&lt;br>Die App wird in &lt;font color=#FFCE16>&lt;b>%1$d Sek.&lt;/b> geschlossen&lt;/font>. Der aktuelle Fortschritt wird automatisch gespeichert.</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="one"><Data>Die Kameraversion, die du verwendest ist mit deinem Gerätemodell nicht kompatibel.&lt;br>Die App wird in &lt;font color=#FFCE16>&lt;b>%1$d Sek.&lt;/b>&lt;/font> geschlossen. Deinstalliere Kamera-Updates und versuche es erneut.</Data></item>
+        <item quantity="other"><Data>Die Kameraversion, die du verwendest ist mit deinem Gerätemodell nicht kompatibel.&lt;br>Die App wird in &lt;font color=#FFCE16>&lt;b>%1$d Sek.&lt;/b>&lt;/font> geschlossen. Deinstalliere Kamera-Updates und versuche es erneut.</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="one">%1$d Min</item>
+        <item quantity="other">%1$d Min</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="one">%1$d Sek</item>
+        <item quantity="other">%1$d Sek</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="one">Timer aktiviert (%1$d Sek.). Fotos werden auf dieses Gerät übertragen.</item>
+        <item quantity="other">Timer aktiviert (%1$d Sek.). Fotos werden auf dieses Gerät übertragen.</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="one">%1$d Entwurf löschen?</item>
+        <item quantity="other">%1$d Entwürfe löschen?</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="one">Füge bis zu %d Voreinstellung hinzu.</item>
+        <item quantity="other">Füge bis zu %d Voreinstellungen hinzu.</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="one">%d Voreinstellung jetzt löschen?</item>
+        <item quantity="other">%d Voreinstellungen jetzt löschen?</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="one">%d Voreinstellung gelöscht</item>
+        <item quantity="other">%d Voreinstellungen gelöscht</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="one">%d Voreinstellung importiert</item>
+        <item quantity="other">%d Voreinstellungen importiert</item>
+    </plurals>
+    <plurals name="fjs">
+        <item quantity="one">%d neue Benachrichtigung</item>
+        <item quantity="other">%d neue Benachrichtigungen</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="one">%d sek.</item>
+        <item quantity="other">%d sek.</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="one">%1$s Min.</item>
+        <item quantity="other">%1$s Min.</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="one">Live-Moment wird erfasst, bis zu %d Sek.</item>
+        <item quantity="other">Live-Moment wird erfasst, bis zu %d Sek.</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="one">Aufnahme %d Sekunde</item>
+        <item quantity="other">Aufnahme %d Sekunden</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="one">Widerrufen (%d)</item>
+        <item quantity="other">Widerrufen (%d)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="one">Du kannst Time-Freeze-Videos nur mit %d Motiv aufnehmen.</item>
+        <item quantity="other">Du kannst Time-Freeze-Videos nur mit %d Motiven aufnehmen.</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="one">%1$s Foto</item>
+        <item quantity="other">%1$s Fotos</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="one">%d Voreinstellung importiert</item>
+        <item quantity="other">%d Voreinstellungen importiert</item>
+    </plurals>
+</resources>

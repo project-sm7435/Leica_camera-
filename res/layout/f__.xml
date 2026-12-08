@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="@dimen/c8k" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.NormalRoundView android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="@dimen/c8k" android:scaleType="centerCrop" app:asf="@dimen/c8e">
+        <ImageView android:id="@id/filter_item_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/color_effect_image_original" android:scaleType="centerCrop" />
+        <ImageView android:layout_gravity="right|top" android:id="@id/filter_more_botton" android:background="@drawable/bg_filter_management_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8g" android:layout_marginRight="@dimen/c8f" android:contentDescription="@string/gjm" />
+    </com.android.camera.ui.NormalRoundView>
+    <TextView android:textSize="@dimen/c8h" android:textColor="@color/filter_management_item_name_color" android:layout_gravity="center|top" android:id="@id/filter_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8i" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bek">440.0dp</dimen>
+    <dimen name="ber">55.000008%</dimen>
+    <dimen name="bes">79.99999%</dimen>
+</resources>

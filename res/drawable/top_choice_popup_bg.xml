@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/leica_bg_grey" />
+    <corners android:radius="@dimen/ebh" android:topLeftRadius="0.0dp" android:topRightRadius="0.0dp" android:bottomLeftRadius="@dimen/ebh" android:bottomRightRadius="@dimen/ebh" />
+</shape>

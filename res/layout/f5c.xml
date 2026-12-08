@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/vlog_pro_feature_holder" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/vlog_pro_updating" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/emm">
+        <ProgressBar android:id="@id/vlog_pro_updating_progress" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginBottom="@dimen/emt" android:indeterminateDrawable="@drawable/post_process_progress_vector" android:indeterminateDuration="@integer/ewz" style="?android:progressBarStyleLarge" />
+        <TextView android:textSize="@dimen/cks" android:textColor="@android:color/white" android:id="@id/vlog_pro_updating_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/emt" android:text="@string/guc" android:layout_marginStart="11.0dp" />
+    </LinearLayout>
+    <com.android.camera.ui.SideFadingMiuiRecyclerView android:layout_gravity="center|bottom" android:id="@id/vlog_pro_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/emt" />
+</FrameLayout>

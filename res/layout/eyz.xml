@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/root_view" android:layout_width="@dimen/efb" android:layout_height="@dimen/ees">
+        <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/img_root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/eci" android:minWidth="@dimen/eez" app:aav="parent" app:abe="parent" app:abi="parent">
+            <com.android.camera.ui.ColorImageView android:id="@id/main_image" android:visibility="gone" android:layout_width="@dimen/eez" android:layout_height="@dimen/eez" android:scaleType="centerInside" android:minWidth="@dimen/eez" />
+        </com.xiaomi.camera.ui.blur.BlurBackgroundView>
+        <com.android.camera.ui.ScrollTextview android:textSize="@dimen/ef7" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/label_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ef3" android:maxWidth="@dimen/ees" android:maxLines="3" android:lineBreakWordStyle="phrase" app:aav="parent" app:abe="parent" app:abh="@id/img_root" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

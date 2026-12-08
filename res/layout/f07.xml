@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="start|bottom" android:id="@id/tip_base_layout" android:layout_width="@dimen/boo" android:layout_height="@dimen/boo"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/tip_image" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:scaleType="fitCenter" android:contentDescription="@null" />
+    <RelativeLayout android:layout_gravity="center" android:id="@id/ev_value_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.android.camera.ui.StrokeAdaptiveTextView android:textSize="@dimen/bot" android:id="@id/tip_symbol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <com.android.camera.ui.StrokeAdaptiveTextView android:textSize="@dimen/bot" android:id="@id/tip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tip_symbol" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</FrameLayout>

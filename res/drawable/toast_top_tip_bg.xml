@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/e_e" />
+    <corners android:radius="@dimen/e_b" />
+    <padding android:left="@dimen/e_g" android:right="@dimen/e_g" />
+</shape>

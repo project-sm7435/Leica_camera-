@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="@dimen/bk5" android:insetRight="@dimen/bk5" android:insetTop="@dimen/bk5" android:insetBottom="@dimen/bk5"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape android:shape="rectangle">
+        <corners android:radius="@dimen/dho" />
+        <solid android:color="?tf" />
+    </shape>
+</inset>

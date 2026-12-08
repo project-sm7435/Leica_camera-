@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.StrokeAdaptiveTextView android:textSize="@dimen/eua" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/focal_length_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/eu_" android:maxLines="1" android:includeFontPadding="false" app:ag6="1.0" app:b20="@color/alpha20_black" />
+    <com.android.camera.ui.StrokeAdaptiveTextView android:textSize="@dimen/euc" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/focal_length_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/eub" android:text="@string/i_u" android:maxLines="1" android:includeFontPadding="false" app:ag6="1.0" app:b20="@color/alpha20_black" />
+</FrameLayout>

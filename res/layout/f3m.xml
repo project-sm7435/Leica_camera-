@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/workspace_management_parent" android:background="@color/black" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/filter_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8r" android:layout_marginHorizontal="@dimen/c8p">
+            <ImageButton android:layout_gravity="left" android:id="@id/filter_back_button" android:background="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_filter_management_back" android:contentDescription="@string/gdl" />
+            <TextView android:textSize="@dimen/c8o" android:textColor="@color/filter_management_title_color" android:layout_gravity="center" android:id="@id/filter_title_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gjo" android:fontFamily="misans-normal" android:textFontWeight="380" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c8q">
+            <TextView android:textSize="@dimen/c8n" android:textColor="@color/filter_management_subtitle_color" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/filter_subtitle_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gjn" android:fontFamily="misans-normal" android:textFontWeight="330" />
+        </LinearLayout>
+        <com.android.camera.ui.SideFadingSpringBackLayout android:id="@id/filter_springbacklayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/c8l" app:au0="bc1" app:au4="@id/filter_data_list">
+            <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center|top" android:id="@id/filter_data_list" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+        </com.android.camera.ui.SideFadingSpringBackLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/filter_management_cover" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/manual_workspace_cover" />
+</FrameLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.fragment.videoprompter.MainScreenVideoPrompterAdjustLayout android:layout_gravity="bottom" android:paddingBottom="0.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/eha"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/adjust_blur_background" android:background="@color/alpha90_black" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/rotateLayout" android:layout_width="match_parent" android:layout_height="@dimen/cmm" android:layout_marginHorizontal="@dimen/cmn">
+        <LinearLayout android:orientation="vertical" android:id="@id/adjust_text_size_container" android:layout_width="match_parent" android:layout_height="@dimen/cmj">
+            <TextView android:textSize="@dimen/ehi" android:textColor="@color/white" android:id="@id/adjust_text_size_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i6_" />
+            <micamx.compat.ui.miuix.widget.HyperProgressSeekBar android:id="@id/adjust_text_size_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cmk" app:ys="true" app:arj="@color/transparent" app:ary="@color/white" app:arz="@dimen/e1a" app:awf="true" app:b_i="true" style="@style/iye" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/adjust_text_speed_container" android:layout_width="match_parent" android:layout_height="@dimen/cmj" android:layout_marginTop="@dimen/cml">
+            <TextView android:textSize="@dimen/ehi" android:textColor="@color/white" android:id="@id/adjust_text_speed_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i6a" />
+            <micamx.compat.ui.miuix.widget.HyperProgressSeekBar android:id="@id/adjust_text_speed_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cmk" app:ys="true" app:arj="@color/transparent" app:ary="@color/white" app:arz="@dimen/e1a" app:awf="true" app:b_i="true" style="@style/iye" />
+        </LinearLayout>
+    </LinearLayout>
+</com.android.camera.fragment.videoprompter.MainScreenVideoPrompterAdjustLayout>

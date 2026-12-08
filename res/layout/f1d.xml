@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/video_prompter_edit_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/edit_head" android:layout_width="match_parent" android:layout_height="@dimen/ehs" app:aav="parent" app:abe="parent" app:abi="parent">
+        <ImageView android:id="@id/edit_exit" android:layout_width="@dimen/eht" android:layout_height="@dimen/eht" android:src="@drawable/video_prompter_edit_exit" android:contentDescription="@string/h1u" android:layout_marginStart="@dimen/ehq" />
+        <ImageView android:id="@id/edit_undo" android:layout_width="@dimen/eht" android:layout_height="@dimen/eht" android:src="@drawable/video_prompter_edit_undo" android:contentDescription="@string/i6u" android:layout_marginEnd="@dimen/ei0" android:layout_toStartOf="@id/edit_redo" />
+        <ImageView android:id="@id/edit_redo" android:layout_width="@dimen/eht" android:layout_height="@dimen/eht" android:src="@drawable/video_prompter_edit_redo" android:contentDescription="@string/i6s" android:layout_marginEnd="@dimen/ei0" android:layout_toStartOf="@id/edit_done" />
+        <ImageView android:id="@id/edit_done" android:layout_width="@dimen/eht" android:layout_height="@dimen/eht" android:src="@drawable/video_prompter_edit_done" android:contentDescription="@string/h0i" android:layout_marginEnd="@dimen/ehr" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/ehz" android:textColor="@color/video_prompter_text_count_color" android:id="@id/total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ehy" app:abe="parent" app:abh="@id/edit_head" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" app:aaq="@id/import_text_container" app:aav="parent" app:abe="parent" app:abh="@id/total">
+        <EditText android:textSize="@dimen/ehx" android:gravity="start|top" android:id="@id/edit_view" android:background="@null" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="false" android:inputType="textLongMessage|textCapSentences|textMultiLine|textImeMultiLine" android:imeOptions="actionDone|flagNoFullscreen" android:textAlignment="textStart" android:paddingStart="@dimen/ehw" android:paddingEnd="@dimen/ehw" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/import_text_container" android:background="@drawable/bg_video_prompter_import_container" android:layout_width="match_parent" android:layout_height="@dimen/ei3" app:aap="parent" app:aav="parent" app:abe="parent">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/import_text_view" android:layout_width="@dimen/ei4" android:layout_height="@dimen/ei4" android:src="@drawable/video_prompter_edit_import" android:importantForAccessibility="no" />
+            <TextView android:textSize="@dimen/ehu" android:textColor="@color/video_prompter_import_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i6n" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

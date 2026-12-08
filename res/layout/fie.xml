@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/fie" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_top_navigation_layout" android:layout_width="match_parent" android:layout_height="@dimen/du4" android:layout_marginHorizontal="@dimen/eqh">
+        <ImageView android:gravity="center" android:id="@id/iv_top_extra_menu_back" android:layout_width="@dimen/e9v" android:layout_height="@dimen/e9v" android:src="@drawable/ic_vector_config_back" android:layout_centerVertical="true" android:contentDescription="@string/gx4" />
+        <TextView android:textSize="@dimen/ecy" android:textColor="@color/white" android:id="@id/atv_top_extra_menu_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hql" android:layout_centerInParent="true" android:contentDescription="@string/hql" android:contextClickable="true" />
+        <ImageView android:gravity="center" android:id="@id/watermark_description" android:visibility="gone" android:layout_width="@dimen/du3" android:layout_height="@dimen/du3" android:src="@drawable/ic_parameter_description_entrance_normal" android:layout_centerVertical="true" android:contentDescription="@string/i7n" android:alpha="0.8" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:id="@id/config_extra_watermark_switch_recyclerview" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:id="@id/config_top_extra_menu_recyclerview" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingStart="@dimen/ebw" android:paddingEnd="@dimen/ebv" android:layout_marginHorizontal="@dimen/ebt" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wm_top_menu_more_item_ly" android:background="@drawable/wm_top_menu_more_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/erq" android:layout_marginTop="@dimen/ers" android:layout_marginBottom="@dimen/err" android:layout_marginHorizontal="@dimen/ebw">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="16.0dp" app:aap="parent" app:abe="parent" app:abi="parent">
+            <TextView android:textSize="14.0dp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/i9c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i9c" />
+            <ImageView android:id="@id/more_item_point" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:src="@drawable/ic_vector_wm_more_item_point" android:importantForAccessibility="no" android:layout_marginStart="2.0dp" />
+        </LinearLayout>
+        <ImageView android:id="@id/more_item_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vector_wm_more_item_arrow" android:importantForAccessibility="no" android:layout_marginEnd="16.0dp" app:aap="parent" app:aav="parent" app:abi="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:id="@id/layout_watermark_switch_close" android:visibility="gone" layout="@layout/ezx" />
+    <include android:id="@id/layout_watermark_switch_standard" android:visibility="gone" layout="@layout/f01" />
+    <include android:id="@id/layout_watermark_switch_leica" android:visibility="gone" layout="@layout/ezz" />
+    <include android:id="@id/layout_watermark_switch_westcoast" android:visibility="gone" layout="@layout/f02" />
+</LinearLayout>

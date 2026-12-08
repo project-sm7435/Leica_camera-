@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ish" parent="@style/ie8">
+        <item name="b3z">center</item>
+        <item name="b4h">fixed</item>
+    </style>
+    <style name="ivi" parent="@style/irh">
+        <item name="android:textAppearance">?b5k</item>
+        <item name="android:textColor">?se</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_gravity">start|top</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">@integer/ews</item>
+    </style>
+    <style name="ivl" parent="@style/ieb">
+        <item name="android:layout_gravity">start|bottom</item>
+    </style>
+</resources>

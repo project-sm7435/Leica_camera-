@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="c19">60.0dp</dimen>
+    <dimen name="c1h">30.0dp</dimen>
+    <dimen name="c62">8.0dp</dimen>
+    <dimen name="c_8">12.0dp</dimen>
+    <dimen name="cg8">165.22dp</dimen>
+    <dimen name="cg9">380.0dp</dimen>
+    <dimen name="ees">110.0dp</dimen>
+    <dimen name="eez">40.0dp</dimen>
+    <dimen name="ef1">13.0dp</dimen>
+    <dimen name="efb">110.0dp</dimen>
+</resources>

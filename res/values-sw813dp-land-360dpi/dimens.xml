@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bme">0.0dp</dimen>
+    <dimen name="bo7">21.73999dp</dimen>
+    <dimen name="bo8">25.0dp</dimen>
+    <dimen name="c1r">176.94998dp</dimen>
+    <dimen name="cu9">150.0dp</dimen>
+    <dimen name="cuh">33.25dp</dimen>
+    <dimen name="daq">15.409973sp</dimen>
+    <dimen name="dka">143.06dp</dimen>
+    <dimen name="dkc">80.19998dp</dimen>
+    <dimen name="dkq">100.0dp</dimen>
+    <dimen name="dmf">-0.59000003dp</dimen>
+    <dimen name="dml">170.0dp</dimen>
+    <dimen name="dxa">641.84375dp</dimen>
+</resources>

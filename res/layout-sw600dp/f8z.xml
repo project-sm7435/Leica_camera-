@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.xiaomi.camera.features.zoompanel.ui.view.ZoomPanelMaskView android:layout_gravity="start|center" android:id="@id/zoom_panel_mask" android:visibility="gone" android:layout_width="@dimen/etk" android:layout_height="@dimen/etj" />
+    <FrameLayout android:layout_gravity="start|center" android:id="@id/zoom_panel_layout" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.xiaomi.camera.features.zoompanel.ui.view.ScaleZoomPanelView android:id="@id/zoom_panel" android:layout_width="@dimen/etk" android:layout_height="@dimen/etj" />
+    </FrameLayout>
+    <com.xiaomi.camera.features.zoompanel.ui.view.ZoomPanelTipView android:layout_gravity="start|center" android:id="@id/fix" android:visibility="gone" android:layout_width="@dimen/etr" android:layout_height="wrap_content" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/top_hint_recording_time_bg" />
+    <corners android:topLeftRadius="@dimen/eda" android:topRightRadius="@dimen/eda" android:bottomLeftRadius="@dimen/eda" android:bottomRightRadius="@dimen/eda" />
+</shape>

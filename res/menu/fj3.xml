@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/live_exit_record_icon" android:id="@id/gsk" android:title="@string/gsk" />
+    <item android:icon="@drawable/live_save_draft_icon" android:id="@id/gu5" android:title="@string/gu5" />
+</menu>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.ToggleSwitch android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/bia" android:layout_marginTop="@dimen/bib" app:jn="#33000000" app:jz="#66ffffff" app:k0="@dimen/bi_" app:p6="false" app:b7c="@string/hzi" app:b7d="#b3ffffff" app:b7g="@string/hzj" app:b7h="#ffffff" app:b7r="@dimen/bic" app:b89="#00a8ff" app:b8f="@dimen/bid"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

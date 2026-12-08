@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera2.compat.theme.custom.cv.tab.CapsuleLayoutCV android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:b4v="@id/bottom_external_mode_capsule_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/bottom_external_mode_capsule_layout" android:background="@drawable/bg_external_mode_capsule_bg_lc" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/dbf">
+        <ImageView android:layout_gravity="end|center" android:id="@id/bottom_external_mode_close" android:focusable="false" android:layout_width="@dimen/db_" android:layout_height="@dimen/db_" android:src="@drawable/ic_mode_tips_close_lc" android:scaleType="fitXY" />
+        <com.android.camera.ui.StrokeAdaptiveTextView android:textSize="@dimen/dbc" android:textColor="@color/white" android:layout_gravity="end|center" android:id="@id/bottom_external_mode_text" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scrollHorizontally="true" android:singleLine="true" android:textDirection="ltr" android:layout_marginStart="@dimen/dbh" android:layout_marginEnd="@dimen/db8" android:layout_marginVertical="@dimen/dbb" android:fallbackLineSpacing="true" app:b20="@color/alpha24_black" />
+    </FrameLayout>
+</com.android.camera2.compat.theme.custom.cv.tab.CapsuleLayoutCV>

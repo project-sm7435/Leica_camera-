@@ -1,0 +1,172 @@
+.class public final LOm/c;
+.super Lmv/h;
+.source "SourceFile"
+
+# interfaces
+.implements Lvv/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lmv/h;",
+        "Lvv/p<",
+        "LPw/E;",
+        "Lkv/d<",
+        "-",
+        "Lgv/A;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lmv/e;
+    c = "com.xiaomi.camera.main.data.ImageSaverHelper$initWithLifecycle$1"
+    f = "ImageSaverHelper.kt"
+    l = {
+        0x1f
+    }
+    m = "invokeSuspend"
+.end annotation
+
+
+# instance fields
+.field public a:I
+
+.field public final synthetic b:Landroidx/fragment/app/n;
+
+.field public final synthetic c:Lwv/x;
+
+.field public final synthetic d:Ll7/k;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/fragment/app/n;Lwv/x;Ll7/k;Lkv/d;)V
+    .locals 0
+
+    iput-object p1, p0, LOm/c;->b:Landroidx/fragment/app/n;
+
+    iput-object p2, p0, LOm/c;->c:Lwv/x;
+
+    iput-object p3, p0, LOm/c;->d:Ll7/k;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p4}, Lmv/h;-><init>(ILkv/d;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkv/d;)Lkv/d;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lkv/d<",
+            "*>;)",
+            "Lkv/d<",
+            "Lgv/A;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, LOm/c;
+
+    iget-object v0, p0, LOm/c;->c:Lwv/x;
+
+    iget-object v1, p0, LOm/c;->d:Ll7/k;
+
+    iget-object p0, p0, LOm/c;->b:Landroidx/fragment/app/n;
+
+    invoke-direct {p1, p0, v0, v1, p2}, LOm/c;-><init>(Landroidx/fragment/app/n;Lwv/x;Ll7/k;Lkv/d;)V
+
+    return-object p1
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, LPw/E;
+
+    check-cast p2, Lkv/d;
+
+    invoke-virtual {p0, p1, p2}, LOm/c;->create(Ljava/lang/Object;Lkv/d;)Lkv/d;
+
+    move-result-object p0
+
+    check-cast p0, LOm/c;
+
+    sget-object p1, Lgv/A;->a:Lgv/A;
+
+    invoke-virtual {p0, p1}, LOm/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    sget-object v0, Llv/a;->a:Llv/a;
+
+    iget v1, p0, LOm/c;->a:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lgv/l;->b(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    invoke-static {p1}, Lgv/l;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, LOm/c;->b:Landroidx/fragment/app/n;
+
+    iget-object v1, p1, LV/f;->a:Landroidx/lifecycle/B;
+
+    invoke-static {v1}, Landroidx/lifecycle/y;->b(Landroidx/lifecycle/q;)LSw/g;
+
+    move-result-object v1
+
+    new-instance v3, LOm/c$a;
+
+    iget-object v4, p0, LOm/c;->c:Lwv/x;
+
+    iget-object v5, p0, LOm/c;->d:Ll7/k;
+
+    invoke-direct {v3, v4, p1, v5}, LOm/c$a;-><init>(Lwv/x;Landroidx/fragment/app/n;Ll7/k;)V
+
+    iput v2, p0, LOm/c;->a:I
+
+    invoke-interface {v1, v3, p0}, LSw/g;->c(LSw/h;Lkv/d;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    sget-object p0, Lgv/A;->a:Lgv/A;
+
+    return-object p0
+.end method

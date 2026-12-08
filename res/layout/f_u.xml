@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/prompt" android:visibility="gone" android:layout="@layout/f_t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e0f" app:aav="parent" app:abe="parent" app:abi="parent" />
+    <ViewStub android:id="@id/popup_tip" android:visibility="gone" android:layout="@layout/f_s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e09" app:aav="parent" app:abe="parent" app:abi="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

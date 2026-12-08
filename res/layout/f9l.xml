@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dja" android:paddingEnd="@dimen/dja"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/guide_scroll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" android:fillViewport="false" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:id="@id/guide_label_image_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:nd="@android:color/transparent" app:ng="@dimen/djb" app:nh="0.0dp">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/guide_label_image" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/d7d" android:gravity="start" android:id="@id/guide_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="misans-normal" android:textDirection="locale" android:lineHeight="@dimen/djc" android:textFontWeight="330" style="?android:textAppearanceMedium" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/vlog_pro_gallery_item_root" android:layout_width="@dimen/eml" android:layout_height="@dimen/eml" app:nd="@color/fullscreen_background" app:nh="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.NormalRoundView android:gravity="center" android:layout_gravity="center" android:focusable="false" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:asf="@dimen/dwy">
+        <ImageView android:id="@id/vlog_pro_gallery_item_image" android:layout_width="@dimen/emm" android:layout_height="@dimen/emm" android:scaleType="centerCrop" android:contentDescription="@null" />
+    </com.android.camera.ui.NormalRoundView>
+    <ImageView android:id="@id/vlog_pro_gallery_item_indicator" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_vv_gallery_item_selected" android:scaleType="fitXY" android:contentDescription="@null" app:asf="@dimen/dwp" />
+    <TextView android:textSize="@dimen/ekm" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center_horizontal" android:layout_gravity="center|bottom" android:id="@id/vlog_pro_gallery_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ems" android:maxWidth="@dimen/emz" android:singleLine="true" android:fallbackLineSpacing="false" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="right|bottom" android:id="@id/vlog_pro_gallery_item_state" android:visibility="gone" android:layout_width="@dimen/emx" android:layout_height="@dimen/emx" android:layout_marginRight="@dimen/emq" android:layout_marginBottom="@dimen/emq" android:scaleType="centerInside" />
+    <ProgressBar android:layout_gravity="right|bottom" android:id="@id/vlog_pro_gallery_item_loading" android:visibility="gone" android:layout_width="@dimen/emx" android:layout_height="@dimen/emx" android:layout_marginRight="@dimen/emq" android:layout_marginBottom="@dimen/emq" android:indeterminateDrawable="@drawable/vv_download_progress" style="?android:progressBarStyleLarge" />
+</androidx.cardview.widget.CardView>

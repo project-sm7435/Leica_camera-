@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="other">ໂຟກັສແລ້ວ. ກວດພົບ %d ໃບໜ້າ</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="other">%d ພາບໃນຮູບຖ່າຍຕໍ່ເນື່ອງ</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="other">ຊ່ວງເວລາ: %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="other">ຊ່ວງເວລາ: %d ນາທີ</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="other">ຄວາມໄວ: %dX</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="other">ຊ່ວງເວລາ: %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="other">ປ້ອນແລ້ວ %d ຕົວອັກສອນ.</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="other">ປ້ອນສູງສຸດ %d ຕົວອັກສອນ.</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="other">%dວິ</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="other">ທ່ານສາມາດເຊື່ອມຕໍ່ໄດ້ເຖິງ %d ກ້ອງກັບເຄືອຂ່າຍດຽວກັນ</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="other">ທ່ານສາມາດເຊື່ອມຕໍ່ໄດ້ເຖິງ %d ຈໍກັບເຄືອຂ່າຍດຽວກັນ</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="other">ທ່ານສາມາດສ້າງໄດ້ສູງສຸດ %d ໂຄລນໃນໜຶ່ງຄັ້ງ.</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="other"><Data>ບໍ່ສາມາດເຊື່ອມຕໍ່ກັບກ້ອງໄດ້.&lt;br>ແອັບນີ້ຈະຖືກປິດໃນ &lt;font color=#FFCE16>&lt;b>%1$d ວິນາທີ&lt;/b>&lt;/font>. ຫຼັງຈາກນີ້, ລໍຖ້າໜຶ່ງຫຼືສອງນາທີແລະລອງອີກຄັ້ງ.</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="other"><Data>ອຸປະກອນນີ້ຮ້ອນເກີນໄປໃນຕອນນີ້.&lt;br>ແອັບຈະຖືກປິດໃນ &lt;font color=#FFCE16>&lt;b>%1$d ວິນາທີ&lt;/b>&lt;/font>. ຄວາມຄືບໜ້າປັດຈຸບັນຖືກບັນທຶກໂດຍອັດຕະໂນມັດ.</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="other"><Data>ເວີຊັ່ນກ້ອງຖ່າຍຮູບທີ່ທ່ານກຳລັງໃຊ້ນັ້ນບໍ່ເຂົ້າກັນໄດ້ກັບໂມເດວອຸປະກອນຂອງທ່ານ.&lt;br>Tແອັບຈະຖືກປິດໃນ &lt;font color=#FFCE16>&lt;b>%1$d ວິ&lt;/b>&lt;/font>. ຖອນການຕິດຕັ້ງການອັບເດດກ້ອງຖ່າຍຮູບແລະລອງອີກຄັ້ງ.</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="other">%1$d ນາທີ</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="other">%1$d ວິ</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="other">ເປີດໂຕຈັບເວລາ (%1$d ວິນາທີ). ຮູບພາບຈະຖືກໂອນໄປທີ່ອຸປະກອນນີ້.</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="other">ລົບ %1$d ​ໂຄງຮ່າງບໍ?</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="other">ເພີ່ມສູງສຸດ %d ຄ່າທີ່ຕັ້ງໄວ້</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="other">ລົບ %d ເຊັດການຕັ້ງຄ່າຕອນນີ້?</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="other">ລົບ %d ເຊັດການຕັ້ງຄ່າ</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="other">ນໍາເຂົ້າ %d ເຊັດການຕັ້ງຄ່າ</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="other">%dວິ</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="other">%1$s ນາທີ</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="other">ການບັນທຶກຊ່ວງເວລາສົດ, ສູງສຸດ %d ວິ</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="other">ບັນທຶກ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="other">ທ່ານສາມາດຖ່າຍວິດີໂອແຊ່ແຂງເວລາໄດ້ສູງສຸດ %d ວັດຖຸ.</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="other">%1$s ຮູບພາບ</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="other">ນໍາເຂົ້າ %d ເຊັດການຕັ້ງຄ່າ</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.ui.widget.StrokeAdaptiveTextView android:textSize="@dimen/dp2" android:textColor="@android:color/white" android:id="@id/pic_style_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/doy" android:maxWidth="@dimen/doz" android:text="@string/gvp" android:textDirection="ltr" android:paddingHorizontal="@dimen/dp0" android:paddingVertical="@dimen/dp1" app:b21="@dimen/doo" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dot" android:paddingStart="@dimen/dov" android:paddingEnd="@dimen/dou">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/pic_style_reset" android:background="@drawable/pic_style_reset_bg" android:layout_width="@dimen/dos" android:layout_height="@dimen/dos" android:src="@drawable/ic_pic_style_reset" android:scaleType="centerInside" android:contentDescription="@null" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/pic_style_selector_bar" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/e31" android:layout_marginTop="@dimen/dow">
+        <micamx.compat.ui.widget.seekbar.IndicatorTickedSeekBar android:layout_gravity="center" android:id="@id/pic_style_slider_view" android:layout_width="match_parent" android:layout_height="match_parent" app:bah="@color/zoom_slider_normal_color" app:bai="@dimen/e8k" app:baj="@dimen/e3c" app:bak="true" app:bam="@color/tint_color_yellow_depth2" app:bao="@dimen/bnr" app:baq="@dimen/bnu" app:bas="@dimen/e8m" app:bat="50" app:bau="-50" app:bav="move_tick" app:bay="0" app:bb6="false" app:bb8="true" app:bb_="true" app:bba="@dimen/e8r" app:bbb="@color/zoom_slider_normal_color" app:bbc="@dimen/dox" app:bbd="@dimen/e8r" app:bbe="5.0" app:bbf="@dimen/bny" />
+    </FrameLayout>
+</LinearLayout>

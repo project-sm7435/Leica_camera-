@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_sticker_template_0" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/sticker_result_layout" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_width="@dimen/e5q" android:layout_height="@dimen/e5o" android:layout_marginTop="@dimen/e5p" android:src="@drawable/ic_sticker_title" android:scaleType="centerInside" />
+        <FrameLayout android:id="@id/sticker_result_show_animator_layout" android:layout_width="@dimen/e5q" android:layout_height="@dimen/e5j" android:layout_marginTop="@dimen/e5l">
+            <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/sticker_result_show_animator_root" android:background="@color/white" android:visibility="gone" android:layout_width="@dimen/e5k" android:layout_height="@dimen/e5j">
+                <FrameLayout android:layout_gravity="center" android:id="@id/sticker_result_show" android:background="@drawable/bg_sticker_collage_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <FrameLayout android:id="@id/sticker_preview_exit_hint_layout" android:background="@color/white_alpha_90" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <miuix.androidbasewidget.widget.ProgressBar android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/e5x" android:layout_marginTop="@dimen/e5y" android:indeterminateTint="@color/black" />
+                    <TextView android:textSize="@dimen/e58" android:textColor="@color/alpha80_black" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e60" android:text="@string/hxx" android:layout_marginHorizontal="@dimen/e5z" />
+                </FrameLayout>
+            </FrameLayout>
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:layout_gravity="right" android:orientation="vertical" android:id="@id/sticker_result_operate_layout" android:layout_width="@dimen/e5u" android:layout_height="match_parent">
+            <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/sticker_result_operate_print" android:layout_width="@dimen/e5s" android:layout_height="@dimen/e5s" android:contentDescription="@string/htc">
+                <ImageView android:layout_gravity="center" android:id="@id/im_sticker_result_operate_print" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/im_sticker_result_operate_print_loading" android:visibility="gone" android:layout_width="@dimen/e5r" android:layout_height="@dimen/e5r" android:indeterminateDrawable="@drawable/vv_download_progress" style="?android:progressBarStyleLarge" />
+            </com.xiaomi.camera.ui.blur.BlurBackgroundView>
+            <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/sticker_result_operate_done" android:layout_width="@dimen/e5s" android:layout_height="@dimen/e5s" android:layout_marginTop="@dimen/e5t" android:contentDescription="@string/h0i">
+                <ImageView android:layout_gravity="center" android:id="@id/im_sticker_result_operate_done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_sticker_result_operate_done" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/im_sticker_result_operate_done_loading" android:visibility="gone" android:layout_width="@dimen/e5r" android:layout_height="@dimen/e5r" android:indeterminateDrawable="@drawable/vv_download_progress" style="?android:progressBarStyleLarge" />
+            </com.xiaomi.camera.ui.blur.BlurBackgroundView>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/print_layout" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="@dimen/e5d">
+        <ImageView android:id="@id/bt_waiting_print_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e5c" android:src="@drawable/ic_sticker_print_back" />
+        <FrameLayout android:id="@id/waiting_install_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <miuix.androidbasewidget.widget.ProgressBar android:layout_gravity="center_horizontal" android:id="@id/waiting_install_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e5e" android:indeterminateTint="@color/black" style="?arg" />
+            <ScrollView android:id="@id/install_result_show_layout" android:layout_width="match_parent" android:layout_height="@dimen/e56" android:layout_marginTop="@dimen/e57">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/e5_" android:textColor="@color/alpha95_black" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i7i" />
+                    <TextView android:textSize="@dimen/e58" android:textColor="#a3000000" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/e59" android:text="@string/i7j" />
+                </LinearLayout>
+            </ScrollView>
+            <TextView android:textSize="@dimen/e53" android:textColor="@color/alpha80_black" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/bt_waiting_print_retry" android:background="@drawable/bg_secondscreen_sticker_retry_button" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/e52" android:layout_marginBottom="@dimen/e51" android:text="@string/i7l" android:contentDescription="@string/i7l" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/printing_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/ic_icon_flip" android:layout_width="@dimen/e5f" android:layout_height="@dimen/e5f" android:layout_marginTop="@dimen/e5g" android:src="@drawable/icon_flip_waiting_authorize" android:scaleType="centerInside" android:contentDescription="@null" />
+            <ScrollView android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="@dimen/e5h" android:layout_marginTop="@dimen/e5i">
+                <TextView android:textSize="@dimen/e53" android:textColor="@color/alpha95_black" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i7k" />
+            </ScrollView>
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="bdm">true</bool>
+    <bool name="bdn">true</bool>
+    <bool name="bdo">false</bool>
+    <bool name="bdp">true</bool>
+    <bool name="bdq">true</bool>
+    <bool name="bdr">false</bool>
+    <bool name="bds">true</bool>
+    <bool name="bdt">true</bool>
+    <bool name="bdu">false</bool>
+    <bool name="bdv">true</bool>
+    <bool name="bdw">false</bool>
+    <bool name="bdx">false</bool>
+    <bool name="bdy">true</bool>
+    <bool name="bdz">true</bool>
+    <bool name="be0">false</bool>
+    <bool name="be1">true</bool>
+    <bool name="be2">false</bool>
+    <bool name="be3">false</bool>
+    <bool name="be4">false</bool>
+</resources>

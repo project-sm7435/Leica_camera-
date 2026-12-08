@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="other">포커스됨, %d개의 얼굴 감지됨</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="other">연속 촬영 %d장</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="other">간격: %d초</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="other">기간: %d분</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="other">속도: %d배</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="other">기간: %d초</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="other">%d자리 문자를 입력하셨습니다.</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="other">최대 %d자리 문자를 입력하세요.</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="other">%d초</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="other">카메라 최대 %d대를 동일한 네트워크에 연결 가능</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="other">모니터 최대 %d대를 동일한 네트워크에 연결 가능</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="other">한 번에 최대 %d개의 클론 생성 가능</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="other"><Data>카메라에 연결할 수 없습니다.&lt;br>앱이 &lt;font color=#FFCE16>&lt;b>%1$d초&lt;/b>&lt;/font> 후에 종료될 것입니다. 1-2분 정도 기다리신 후 다시 시도하세요.</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="other"><Data>기기가 과열됐습니다.&lt;br>앱이 &lt;font color=#FFCE16>&lt;b>%1$d초&lt;/b>&lt;/font> 후에 종료될 것입니다. 현재 진행 과정은 자동으로 저장될 것입니다.</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="other"><Data>사용 중이신 카메라 버전이 기기 모델과 호환되지 않습니다.&lt;br>앱이 &lt;font color=#FFCE16>&lt;b>%1$d초&lt;/b>&lt;/font> 후에 종료됩니다. 카메라의 업데이트를 제거하시고 다시 시도하세요.</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="other">%1$d초</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="other">타이머 (%1$d초)를 켰습니다. 사진이 이 기기로 전송됩니다.</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="other">%1$d개 작성 중인 글을 삭제하시겠습니까?</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="other">최대 %d개 프리셋 추가 가능</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="other">%d개 프리셋을 삭제할까요?</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="other">%d개 프리셋 삭제함</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="other">%d개 프리셋 가져옴</item>
+    </plurals>
+    <plurals name="fjs">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="other">%d초</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="other">%1$s분</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="other">최대 %d초 동안 라이브 모먼트 촬영</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="other">%d초 녹화</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="other">철회(%d)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="other">최대 %d개의 대상 타임 프리즈 동영상 촬영 가능</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="other">%1$s개 사진</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="other">프리셋 %d개 가져옴</item>
+    </plurals>
+</resources>

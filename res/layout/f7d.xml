@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/top_choice_popup_root" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/top_choice_popup_panel" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="@dimen/eb7" app:aap="parent" app:aav="parent" app:abe="parent" app:abi="parent" app:abj="0.0">
+        <View android:id="@id/top_choice_popup_bg" android:background="@drawable/top_choice_popup_bg" android:layout_width="0.0dp" android:layout_height="match_parent" app:aap="parent" app:aav="parent" app:abe="parent" app:abi="parent" app:abj="0.0" />
+        <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/top_choice_popup_blur" android:layout_width="0.0dp" android:layout_height="match_parent" app:a5b="true" app:aap="parent" app:aav="parent" app:abe="parent" app:abi="parent" app:abj="0.0" />
+        <TextView android:textSize="@dimen/ebj" android:textColor="@color/white_alpha_60" android:id="@id/top_choice_popup_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ebi" app:aav="parent" app:abe="parent" app:abi="parent" />
+        <miuix.visual.check.VisualCheckGroup android:gravity="center" android:orientation="horizontal" android:id="@id/top_choice_popup_group" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/eb9" android:layout_marginBottom="@dimen/eb8" android:paddingVertical="@dimen/eb_" app:aap="parent" app:aav="parent" app:abe="parent" app:abh="@id/top_choice_popup_title" app:abj="0.0" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

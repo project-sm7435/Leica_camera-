@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/pro_panel_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.xiaomi.camera.features.panel.proparam.widget.CombineSlideView android:layout_gravity="center|bottom" android:id="@id/pro_panel_slider_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/e31" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center|bottom" android:orientation="horizontal" android:id="@id/pro_panel_selector_bar" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/pro_panel_reset_button" android:layout_width="@dimen/dt5" android:layout_height="@dimen/dt5" android:src="@drawable/ic_pro_panel_reset" android:scaleType="centerInside" android:contentDescription="@string/hud" android:layout_marginEnd="@dimen/dt4" />
+        <include android:id="@id/selector_ev" android:layout_width="@dimen/dtc" android:layout_height="@dimen/dt7" android:layout_marginHorizontal="@dimen/dt8" layout="@layout/fg3" />
+        <include android:id="@id/selector_et" android:layout_width="@dimen/dtb" android:layout_height="@dimen/dt7" android:layout_marginHorizontal="@dimen/dt8" layout="@layout/fg3" />
+        <include android:id="@id/selector_iso" android:layout_width="@dimen/dte" android:layout_height="@dimen/dt7" android:layout_marginHorizontal="@dimen/dt8" layout="@layout/fg3" />
+        <include android:id="@id/selector_wb" android:layout_width="@dimen/dtf" android:layout_height="@dimen/dt7" android:layout_marginHorizontal="@dimen/dt8" layout="@layout/fg3" />
+        <include android:id="@id/selector_focus" android:layout_width="@dimen/dtd" android:layout_height="@dimen/dt7" android:layout_marginHorizontal="@dimen/dt8" layout="@layout/fg3" />
+    </LinearLayout>
+</FrameLayout>

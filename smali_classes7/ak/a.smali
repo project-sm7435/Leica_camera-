@@ -1,0 +1,517 @@
+.class public final Lak/a;
+.super Lhi/b;
+.source "SourceFile"
+
+
+# instance fields
+.field public final i:LLr/Z;
+
+.field public final j:Lgv/n;
+
+.field public volatile k:Lio/reactivex/i;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lio/reactivex/i<",
+            "Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public volatile l:Z
+
+.field public volatile m:Z
+
+.field public volatile n:Z
+
+.field public volatile o:Z
+
+.field public final p:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lhi/e;)V
+    .locals 2
+
+    const-string v0, "decoderParams"
+
+    invoke-static {p1, v0}, Lwv/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0, p1}, Lhi/b;-><init>(Lhi/e;)V
+
+    new-instance v0, LLr/Z;
+
+    invoke-direct {v0}, LLr/Z;-><init>()V
+
+    iput-object v0, p0, Lak/a;->i:LLr/Z;
+
+    new-instance v0, LEr/d;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, p1, v1}, LEr/d;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v0}, LCw/d;->p(Lvv/a;)Lgv/n;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lak/a;->j:Lgv/n;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lak/a;->l:Z
+
+    const-string p1, "OCRDecoder"
+
+    iput-object p1, p0, Lak/a;->p:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final e()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lak/a;->p:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final f()Z
+    .locals 0
+
+    iget-object p0, p0, Lhi/b;->a:Lhi/e;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final h(J)Z
+    .locals 6
+
+    iget-boolean v0, p0, Lak/a;->l:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    iput-boolean v1, p0, Lak/a;->l:Z
+
+    iget-object v0, p0, Lak/a;->i:LLr/Z;
+
+    invoke-virtual {v0}, LLr/Z;->b()V
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    iget-object v3, p0, Lak/a;->p:Ljava/lang/String;
+
+    const-string v4, "onDecodeFirstFrameReceived: delay startRealDecode"
+
+    invoke-static {v3, v4, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance v2, LAn/b;
+
+    const/4 v3, 0x3
+
+    invoke-direct {v2, p0, v3}, LAn/b;-><init>(Ljava/lang/Object;I)V
+
+    sget-object v3, Lcom/xiaomi/camera/rx/CameraSchedulers;->sSDKScheduler:Lio/reactivex/v;
+
+    const-string v4, "sSDKScheduler"
+
+    invoke-static {v3, v4}, Lwv/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-wide/16 v4, 0x3e8
+
+    invoke-virtual {v0, v2, v3, v4, v5}, LLr/Z;->d(Lio/reactivex/functions/a;Lio/reactivex/v;J)V
+
+    :cond_0
+    sget-object v0, LYj/a;->h:LYj/a;
+
+    const v2, 0xf4240
+
+    int-to-long v2, v2
+
+    div-long v2, p1, v2
+
+    iget-object v4, v0, LYj/a;->a:Lzp/a;
+
+    iget-object v4, v4, Lzp/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v4}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
+
+    if-nez v4, :cond_1
+
+    move v2, v1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {v4, v2, v3}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->isOCRRegionDetectNeedFrame(J)Z
+
+    move-result v2
+
+    :goto_0
+    invoke-super {p0, p1, p2}, Lhi/b;->h(J)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    iget-object p1, v0, LYj/a;->a:Lzp/a;
+
+    invoke-virtual {p1}, Lzp/a;->a()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    iget-object p1, p0, Lak/a;->k:Lio/reactivex/i;
+
+    if-eqz p1, :cond_2
+
+    iget-boolean p0, p0, Lak/a;->n:Z
+
+    if-nez p0, :cond_2
+
+    if-eqz v2, :cond_2
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    return v1
+.end method
+
+.method public final i(Landroid/media/Image;)V
+    .locals 14
+
+    const/4 v0, 0x0
+
+    const-string v1, "image"
+
+    invoke-static {p1, v1}, Lwv/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Lhi/b;->n()V
+
+    iget-object v1, p0, Lhi/b;->a:Lhi/e;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v1, p0, Lak/a;->k:Lio/reactivex/i;
+
+    if-eqz v1, :cond_6
+
+    new-instance v1, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;
+
+    invoke-direct {v1}, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;-><init>()V
+
+    iget-object v2, p0, Lak/a;->k:Lio/reactivex/i;
+
+    if-eqz v2, :cond_5
+
+    invoke-interface {v2}, Lio/reactivex/i;->isCancelled()Z
+
+    move-result v2
+
+    if-nez v2, :cond_5
+
+    :try_start_0
+    sget-object v2, LYj/a;->h:LYj/a;
+
+    invoke-virtual {p1}, Landroid/media/Image;->getTimestamp()J
+
+    move-result-wide v3
+
+    const v5, 0xf4240
+
+    int-to-long v5, v5
+
+    div-long/2addr v3, v5
+
+    iget-object v5, v2, LYj/a;->a:Lzp/a;
+
+    iget-object v5, v5, Lzp/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
+
+    if-nez v5, :cond_0
+
+    move v3, v0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v5, v3, v4}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->isOCRRegionDetectNeedFrame(J)Z
+
+    move-result v3
+
+    :goto_0
+    if-eqz v3, :cond_3
+
+    invoke-virtual {p1}, Landroid/media/Image;->getCropRect()Landroid/graphics/Rect;
+
+    move-result-object v3
+
+    iget-object v4, p0, Lhi/b;->a:Lhi/e;
+
+    iget-boolean v4, v4, Lhi/e;->c:Z
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {p1}, Landroid/media/Image;->getWidth()I
+
+    move-result v4
+
+    invoke-virtual {p1}, Landroid/media/Image;->getHeight()I
+
+    move-result v5
+
+    sget v6, LNu/i;->a:I
+
+    const-wide/high16 v6, 0x4000000000000000L    # 2.0
+
+    const-wide v8, 0x40031eb851eb851fL    # 2.39
+
+    if-le v4, v5, :cond_1
+
+    int-to-double v10, v5
+
+    int-to-double v12, v4
+
+    div-double/2addr v12, v8
+
+    sub-double/2addr v10, v12
+
+    div-double/2addr v10, v6
+
+    double-to-int v6, v10
+
+    new-instance v7, Landroid/graphics/Rect;
+
+    sub-int/2addr v5, v6
+
+    invoke-direct {v7, v0, v6, v4, v5}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    goto :goto_1
+
+    :cond_1
+    int-to-double v10, v4
+
+    int-to-double v12, v5
+
+    div-double/2addr v12, v8
+
+    sub-double/2addr v10, v12
+
+    div-double/2addr v10, v6
+
+    double-to-int v6, v10
+
+    new-instance v7, Landroid/graphics/Rect;
+
+    sub-int/2addr v4, v6
+
+    invoke-direct {v7, v6, v0, v4, v5}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    :goto_1
+    invoke-virtual {p1, v7}, Landroid/media/Image;->setCropRect(Landroid/graphics/Rect;)V
+
+    goto :goto_2
+
+    :catch_0
+    move-exception p1
+
+    goto :goto_4
+
+    :cond_2
+    :goto_2
+    iget-object v4, p0, Lak/a;->j:Lgv/n;
+
+    invoke-virtual {v4}, Lgv/n;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/xiaomi/ocr/sdk_ocr/OCRData$RotateFlags;
+
+    invoke-virtual {v2, p1, v4}, LYj/a;->e(Landroid/media/Image;Lcom/xiaomi/ocr/sdk_ocr/OCRData$RotateFlags;)V
+
+    invoke-virtual {p1, v3}, Landroid/media/Image;->setCropRect(Landroid/graphics/Rect;)V
+
+    goto :goto_3
+
+    :cond_3
+    iget-boolean v3, p0, Lak/a;->o:Z
+
+    if-nez v3, :cond_4
+
+    iget-object p1, p0, Lak/a;->p:Ljava/lang/String;
+
+    const-string v2, "processOCRDetectionWithImage: need no frame"
+
+    new-array v3, v0, [Ljava/lang/Object;
+
+    invoke-static {p1, v2, v3}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_5
+
+    :cond_4
+    :goto_3
+    invoke-virtual {p1}, Landroid/media/Image;->getWidth()I
+
+    move-result v3
+
+    invoke-virtual {p1}, Landroid/media/Image;->getHeight()I
+
+    move-result p1
+
+    invoke-virtual {v2, v3, p1}, LYj/a;->d(II)V
+
+    iget-object p1, p0, Lhi/b;->a:Lhi/e;
+
+    iget-object p1, p1, Lhi/e;->d:Landroid/graphics/Rect;
+
+    invoke-virtual {v2, p1}, LYj/a;->a(Landroid/graphics/Rect;)Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;
+
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_5
+
+    :goto_4
+    iget-object v2, p0, Lak/a;->p:Ljava/lang/String;
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v3, "processOCRDetectionWithImage: IllegalStateException "
+
+    invoke-static {v3, p1}, LE1/X2;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    invoke-static {v2, p1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_5
+
+    :cond_5
+    iget-object p1, p0, Lak/a;->p:Ljava/lang/String;
+
+    const-string v2, "processOCRDetectionWithImage: region detection task finished"
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    invoke-static {p1, v2, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :goto_5
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lak/a;->n:Z
+
+    iget-object p0, p0, Lak/a;->k:Lio/reactivex/i;
+
+    if-eqz p0, :cond_6
+
+    invoke-interface {p0, v1}, Lio/reactivex/g;->onNext(Ljava/lang/Object;)V
+
+    :cond_6
+    return-void
+.end method
+
+.method public final j(Lhi/h;)V
+    .locals 0
+
+    invoke-virtual {p0}, Lhi/b;->n()V
+
+    iget-object p0, p0, Lhi/b;->a:Lhi/e;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method
+
+.method public final k()V
+    .locals 1
+
+    sget-object p0, LYj/a;->h:LYj/a;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, LYj/a;->c(Landroid/graphics/Point;)V
+
+    return-void
+.end method
+
+.method public final l()V
+    .locals 4
+
+    invoke-super {p0}, Lhi/b;->l()V
+
+    iget-boolean v0, p0, Lak/a;->m:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sSDKScheduler:Lio/reactivex/v;
+
+    const-string v2, "sSDKScheduler"
+
+    invoke-static {v0, v2}, Lwv/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v2, LE1/l2;
+
+    const/4 v3, 0x4
+
+    invoke-direct {v2, p0, v3}, LE1/l2;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v0, v2}, LA9/f0;->g(Lio/reactivex/v;Ljava/lang/Runnable;)Lio/reactivex/disposables/b;
+
+    iput-boolean v1, p0, Lak/a;->m:Z
+
+    iget-object v0, p0, Lak/a;->k:Lio/reactivex/i;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/reactivex/g;->onComplete()V
+
+    :cond_0
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lak/a;->k:Lio/reactivex/i;
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lak/a;->i:LLr/Z;
+
+    invoke-virtual {v0}, LLr/Z;->b()V
+
+    :goto_0
+    iget-object p0, p0, Lak/a;->p:Ljava/lang/String;
+
+    const-string v0, "quit: done"
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method

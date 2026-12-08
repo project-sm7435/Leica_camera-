@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.ui.EvTipView android:gravity="center" android:layout_gravity="center" android:paddingTop="@dimen/c20" android:focusable="false" android:visibility="gone" android:layout_width="@dimen/c21" android:layout_height="@dimen/c21" android:contentDescription="@string/fr5" app:b97="@color/white" app:b98="@drawable/ic_extra_top_bar_ev_tip" app:b99="@dimen/c1x" app:b9_="@dimen/c1y" app:b9a="@dimen/c1z" app:b9b="@dimen/c22" app:b9c="@color/alpha24_black" app:b9d="@dimen/c23"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

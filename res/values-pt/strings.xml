@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fk1">Navegar para a página inicial</string>
+    <string name="fk2">Navegar para cima</string>
+    <string name="fk3">Concluído</string>
+    <string name="fk4">DESATIVADO</string>
+    <string name="fk5">ATIVADO</string>
+    <string name="fk6">Alt+</string>
+    <string name="fk7">Ctrl+</string>
+    <string name="fk8">delete</string>
+    <string name="fk9">enter</string>
+    <string name="fk_">Function+</string>
+    <string name="fka">Meta+</string>
+    <string name="fkb">Shift+</string>
+    <string name="fkc">espaço</string>
+    <string name="fkd">Sym+</string>
+    <string name="fke">Menu+</string>
+    <string name="fkf">Pesquisar…</string>
+    <string name="fkg">Limpar consulta</string>
+    <string name="fkh">Pesquisar</string>
+    <string name="fki">Enviar consulta</string>
+    <string name="fkj">Pesquisa por voz</string>
+    <string name="fkk">Recolher</string>
+    <string name="fzl">Desligar</string>
+    <string name="gc3">Copiar</string>
+    <string name="ghl">%1$s, %2$s</string>
+    <string name="ghm">%1$.2f Mbps</string>
+    <string name="ghn">Mono</string>
+    <string name="gho">%1$d × %2$d</string>
+    <string name="ghp">Alternativa</string>
+    <string name="ghq">CC</string>
+    <string name="ghr">Comentários</string>
+    <string name="ghs">Complementar</string>
+    <string name="ght">Automática</string>
+    <string name="ghu">Nenhuma</string>
+    <string name="ghv">Estéreo</string>
+    <string name="ghw">Sistema surround</string>
+    <string name="ghx">Sistema surround 5.1</string>
+    <string name="ghy">Sistema surround 7.1</string>
+    <string name="ghz">Desconhecido</string>
+    <string name="gi0">Avançado</string>
+    <string name="h6c">Não definido</string>
+    <string name="ht9">\"%1$s\" copiado para a área de transferência.</string>
+    <string name="hyo">%1$s, %2$s</string>
+    <string name="i4z">DESATIVADO</string>
+    <string name="i50">ATIVADO</string>
+</resources>

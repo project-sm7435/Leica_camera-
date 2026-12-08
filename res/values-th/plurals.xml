@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="other">โฟกัสแล้ว ตรวจพบ %d ใบหน้า</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="other">%d ภาพในภาพถ่ายต่อเนื่อง</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="other">ช่วงเวลา: %d วินาที</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="other">ระยะเวลา: %d นาที</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="other">ความเร็ว: %dX</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="other">ระยะเวลา: %d วินาที</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="other">ป้อนแล้ว %d อักขระ</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="other">ป้อนไม่เกิน %d อักขระ</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="other">%d วิ</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="other">คุณสามารถเชื่อมต่อได้ถึง %d กล้องกับเครือข่ายเดียวกัน</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="other">คุณสามารถเชื่อมต่อได้ถึง %d มอนิเตอร์กับเครือข่ายเดียวกัน</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="other">คุณสามารถสร้างได้ถึง %d การโคลนในแต่ละครั้ง</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="other"><Data>ไม่สามารถเชื่อมต่อกับกล้องได้&lt;br>แอปนี้จะถูกปิดใน &lt;font color=#FFCE16>&lt;b>%1$d วินาที&lt;/b>&lt;/font> หลังจากนี้ โปรดรอสักครู่แล้วลองอีกครั้ง</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="other"><Data>อุปกรณ์นี้ร้อนเกินไปในขณะนี้&lt;br>แอปจะถูกปิดใน &lt;font color=#FFCE16>&lt;b>%1$d วินาที&lt;/b>&lt;/font> ความคืบหน้าปัจจุบันถูกบันทึกโดยอัตโนมัติ</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="other"><Data>รุ่นของกล้องที่คุณใช้ไม่รองรับรุ่นอุปกรณ์ของคุณ&lt;br>แอปจะปิดใน &lt;font color=#FFCE16>&lt;b>%1$d วิ&lt;/b>&lt;/font> ถอนการติดตั้งการอัปเดตกล้องแล้วลองอีกครั้ง</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="other">%1$d นาที</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="other">%1$d วินาที</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="other">เปิดตัวจับเวลา (%1$d วินาที) รูปภาพจะถูกถ่ายโอนไปยังอุปกรณ์นี้</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="other">ลบ %1$d ฉบับร่าง?</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="other">เพิ่มค่าที่ตั้งไว้ล่วงหน้าถึง %d รายการ</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="other">ลบ %d พรีเซ็ตเลยไหม?</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="other">ลบแล้ว %d พรีเซ็ต</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="other">นำเข้าแล้ว %d พรีเซ็ต</item>
+    </plurals>
+    <plurals name="fjs">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="other">%d วิ</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="other">%1$s นาที</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="other">บันทึกช่วงเวลาที่บันทึกไว้ นานสูงสุด %d วินาที</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="other">บันทึก %d วินาที</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="other">เพิกถอน (%d)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="other">คุณสามารถถ่ายวิดีโอแบบหยุดเวลาได้เฉพาะกับหัวข้อ %d</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="other">%1$s รูป</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="other">นำเข้าแล้ว %d พรีเซ็ต</item>
+    </plurals>
+</resources>

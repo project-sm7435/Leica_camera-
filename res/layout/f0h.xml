@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/f0h" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center_vertical" android:id="@id/cv_type_navigation_layout" android:layout_width="match_parent" android:layout_height="@dimen/du4" android:layout_marginStart="@dimen/e_4" android:layout_marginEnd="@dimen/e_4">
+        <ImageView android:layout_gravity="start|center" android:id="@id/iv_cv_type_back" android:layout_width="@dimen/e9v" android:layout_height="@dimen/e9v" android:src="@drawable/ic_vector_config_back" android:contentDescription="@string/gx4" />
+        <TextView android:textSize="@dimen/ecy" android:textColor="@color/white" android:ellipsize="marquee" android:layout_gravity="center" android:id="@id/cv_type_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gb1" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:contentDescription="@string/gb1" android:contextClickable="true" />
+    </FrameLayout>
+    <miuix.visual.check.VisualCheckGroup android:gravity="center" android:orientation="horizontal" android:id="@id/cv_type_choice_group" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

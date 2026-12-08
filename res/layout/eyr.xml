@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ai_pose_guide_exit" android:background="@drawable/bg_ai_round_btn" android:layout_width="wrap_content" android:layout_height="@dimen/bgz" android:layout_marginBottom="@dimen/bh0" android:paddingEnd="@dimen/bh1">
+        <ImageView android:layout_width="@dimen/bfs" android:layout_height="@dimen/bfs" android:src="@drawable/ic_ai_effect_close" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/bfv" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/glj" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.android.camera.ui.NormalRoundView android:id="@id/ai_pose_guide_preview_ref_round" android:focusable="false" android:layout_width="@dimen/bhg" android:layout_height="@dimen/bhd" app:asf="@dimen/bhf">
+            <ImageView android:id="@id/ai_pose_guide_preview_ref_image" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+        </com.android.camera.ui.NormalRoundView>
+        <ImageView android:layout_gravity="start|bottom" android:id="@id/ai_pose_guide_preview_ref_expand_icon" android:layout_width="@dimen/bgy" android:layout_height="@dimen/bgy" android:layout_marginBottom="@dimen/bgx" android:src="@drawable/ai_pose_rf_zoom_in" android:contentDescription="@null" android:layout_marginStart="@dimen/bgx" />
+    </FrameLayout>
+</LinearLayout>

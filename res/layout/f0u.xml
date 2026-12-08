@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_view" android:padding="@dimen/dxn" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/dxm" android:layout_above="@id/btn_return">
+        <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/dxq" android:layout_height="@dimen/dxq" android:src="@drawable/ic_second_screen_dialog_album" android:contentDescription="@null" />
+        <androidx.core.widget.NestedScrollView android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dxo" android:overScrollMode="ifContentScrolls">
+            <TextView android:textSize="@dimen/dxp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ge6" />
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    <Button android:textSize="@dimen/dxp" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_return" android:layout_width="match_parent" android:layout_height="@dimen/dxl" android:text="@string/ge7" android:layout_alignParentBottom="true" style="@style/irr" />
+</RelativeLayout>

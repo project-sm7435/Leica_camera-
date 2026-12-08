@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/cje" />
+            <solid android:color="@color/legend_selector_item_not_select_leica_bg" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_legendary_leica_selected_camera_item_highlight_bg" />
+</layer-list>

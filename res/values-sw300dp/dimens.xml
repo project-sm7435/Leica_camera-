@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="e_i">16.0dp</dimen>
+    <dimen name="e_l">24.0dp</dimen>
+    <dimen name="e_m">20.0dp</dimen>
+    <dimen name="e_n">15.5dp</dimen>
+    <dimen name="e_p">260.0dp</dimen>
+    <dimen name="e_s">14.0sp</dimen>
+    <dimen name="e_t">0.0dp</dimen>
+    <dimen name="e_v">102.0dp</dimen>
+</resources>

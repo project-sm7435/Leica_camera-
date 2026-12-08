@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/arrow_root" android:paddingTop="@dimen/c_m" android:paddingBottom="@dimen/c_m" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/cmh" android:layoutDirection="ltr" android:paddingStart="@dimen/c_l" android:paddingEnd="@dimen/c_l">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/arrow" android:layout_width="@dimen/c__" android:layout_height="@dimen/c__" android:elevation="2.0dp" />
+        <com.android.camera.fragment.presentation.LinearGradientSlideView android:id="@id/slide_mask" android:layout_width="@dimen/c_a" android:layout_height="match_parent" android:layout_marginRight="@dimen/c_e" android:elevation="1.0dp" />
+        <com.android.camera.ui.ScrollTextview android:textSize="@dimen/c_j" android:textColor="@color/white_alpha_75" android:ellipsize="marquee" android:id="@id/slide_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/c_f" android:maxWidth="@dimen/c_g" android:text="@string/h6b" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/thumbnail_container" android:focusable="false" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cm6" android:layout_marginBottom="@dimen/cm5">
+        <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/v9_thumbnail_layout" android:focusable="false" android:layout_width="@dimen/cm4" android:layout_height="@dimen/cm4" app:nd="@color/transparent" app:ng="@dimen/dpb" app:nh="0.0dp">
+            <ImageView android:layout_gravity="center" android:id="@id/v9_thumbnail_image" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@string/foq" />
+        </androidx.cardview.widget.CardView>
+        <TextView android:textSize="@dimen/cmg" android:textColor="@color/white_alpha_60" android:id="@id/enter_album_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/cm6" android:text="@string/h6a" />
+    </LinearLayout>
+</LinearLayout>

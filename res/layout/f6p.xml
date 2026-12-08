@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.fragment.videoprompter.SecondScreenArbitraryRectLayout android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="@dimen/ej4" android:layout_marginTop="120.0dp" android:importantForAccessibility="no" android:layout_marginStart="@dimen/ej5"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/top_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:abi="parent">
+        <LinearLayout android:id="@id/move_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/move_view" android:visibility="gone" android:layout_width="@dimen/ei8" android:layout_height="@dimen/ejf" android:layout_marginTop="@dimen/ei1" android:layout_marginStart="@dimen/ei1" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="end|top" android:id="@id/close_btn" android:visibility="gone" android:layout_width="@dimen/ei8" android:layout_height="@dimen/ejf" android:layout_marginTop="@dimen/ei1" android:contentDescription="@string/gik" android:layout_marginEnd="@dimen/ei1" />
+    </LinearLayout>
+    <ScrollView android:scrollbarStyle="outsideOverlay" android:id="@id/video_prompt_text_container" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/ejg" app:aaq="@id/bottom_container" app:abh="@id/top_container">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/white" android:id="@id/video_prompt_text_view" android:layout_width="@dimen/ej_" android:layout_height="wrap_content" android:text="@string/i6b" android:layout_marginStart="@dimen/eje" />
+            <LinearLayout android:orientation="vertical" android:id="@id/blankArea" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/floating_btn_container" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:enabled="true" android:gravity="start|bottom" android:id="@id/edit_text_btn_second" android:background="@drawable/video_prompter_edit_second_nor_bg" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/ei2" android:layout_height="@dimen/ei2" android:layout_marginTop="@dimen/ehv" android:src="@drawable/video_prompter_edit_second" android:contentDescription="@string/i6c" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/bottom_container" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bog" android:layout_marginStart="@dimen/boh" app:aap="parent" app:aaw="@id/zoom_right" app:abd="@id/zoom_left">
+        <ImageView android:id="@id/close_btn_second" android:visibility="gone" android:layout_width="@dimen/ei2" android:layout_height="@dimen/ei2" android:src="@drawable/ic_video_prompter_close_second" android:contentDescription="@string/gik" android:layout_marginStart="@dimen/bva" app:aaw="@id/play_text_btn_second" app:ab6="spread_inside" app:abe="@id/bottom_container" app:abi="@id/bottom_container" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/play_text_btn_second" android:visibility="gone" android:layout_width="@dimen/ei2" android:layout_height="@dimen/ei2" android:src="@drawable/ic_video_prompter_play_second" android:contentDescription="@string/i6r" android:layout_marginStart="@dimen/eip" app:aap="parent" app:abd="@id/close_btn_second" />
+        <ImageView android:id="@id/edit_text_btn" android:layout_width="@dimen/ei8" android:layout_height="@dimen/ei8" android:layout_marginTop="@dimen/ei5" android:src="@drawable/video_prompter_edit" android:contentDescription="@string/i6c" app:aaw="@id/play_text_btn" app:ab6="spread_inside" app:abe="@id/bottom_container" app:abi="@id/bottom_container" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/play_text_btn" android:layout_width="@dimen/ei8" android:layout_height="@dimen/ei8" android:src="@drawable/ic_video_prompter_play" android:contentDescription="@string/i6r" app:aaw="@id/adjust_text_btn" app:abd="@id/edit_text_btn" app:abi="@id/edit_text_btn" />
+        <ImageView android:id="@id/adjust_text_btn" android:layout_width="@dimen/ei8" android:layout_height="@dimen/ei8" android:src="@drawable/ic_video_prompter_adjust" android:contentDescription="@string/fox" app:aav="@id/bottom_container" app:abd="@id/play_text_btn" app:abi="@id/edit_text_btn" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:id="@id/zoom_left" android:visibility="gone" android:layout_width="@dimen/ejf" android:layout_height="@dimen/ejf" app:aap="parent" app:ab9="parent" />
+    <ImageView android:id="@id/zoom_right" android:visibility="gone" android:layout_width="@dimen/ejf" android:layout_height="@dimen/ejf" app:aap="parent" app:abc="parent" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="end" android:id="@id/zoom_btn" android:visibility="gone" android:layout_width="@dimen/ejf" android:layout_height="@dimen/ejf" app:aav="parent" app:abi="parent" />
+</com.android.camera.fragment.videoprompter.SecondScreenArbitraryRectLayout>

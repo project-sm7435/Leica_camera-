@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="one">ფოკუსირებულია. %d სახე გამოვლინდა</item>
+        <item quantity="other">ფოკუსირებულია. %d სახეები გამოვლინდა</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="one">%d ფოტო დუბლირებულიდან</item>
+        <item quantity="other">%d ფოტო დუბლირებულიდან</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="one">ინტერვალი: %d წამი</item>
+        <item quantity="other">ინტერვალი: %d წამი</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="one">ხანგრძლივობა: %d წუთი</item>
+        <item quantity="other">ხანგრძლივობა: %d წუთი</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="one">სიჩქარე: %dX</item>
+        <item quantity="other">სიჩქარე: %dX</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="one">ხანგრძლივობა: %d წამი</item>
+        <item quantity="other">ხანგრძლივობა: %d წამი</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="one">შეყვანილია %d სიმბოლო.</item>
+        <item quantity="other">შეყვანილია %d სიმბოლო.</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="one">შეიყვანეთ %d-მდე სიმბოლო.</item>
+        <item quantity="other">შეიყვანეთ %d-მდე სიმბოლო.</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="one">%dწმ</item>
+        <item quantity="other">%dწმ</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="one">შეგიძლიათ დააკავშიროთ %d-მდე კამერა იმავე ქსელში</item>
+        <item quantity="other">შეგიძლიათ დააკავშიროთ %d-მდე კამერა იმავე ქსელში</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="one">შეგიძლიათ დააკავშიროთ %d-მდე მონიტორი იმავე ქსელში</item>
+        <item quantity="other">შეგიძლიათ დააკავშიროთ %d-მდე მონიტორი იმავე ქსელში</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="one">ამ მომენტში თქვენ შეგიძლიათ შექმნა %d-მდე კლონის.</item>
+        <item quantity="other">ამ მომენტში თქვენ შეგიძლიათ შექმნა %d-მდე კლონის.</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="one"><Data>კამერასთან დაკავშირება ვერ ხერხდება.&lt;br>ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16>&lt;b>%1$d წამში&lt;/b>&lt;/font>. ამის შემდეგ, დაელოდეთ რამდენიმე წუთი და კიდევ სცადეთ.</Data></item>
+        <item quantity="other"><Data>კამერასთან დაკავშირება ვერ ხერხდება.&lt;br>ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16>&lt;b>%1$d წამში&lt;/b>&lt;/font>. ამის შემდეგ, დაელოდეთ რამდენიმე წუთი და კიდევ სცადეთ.</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="one"><Data>ეს მოწყობილობა ძალიან გაცხელდა.&lt;br>ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16>&lt;b>%1$d წამში&lt;/b>&lt;/font>. მიმდინარე პროგრესი შეინახება ავტომატურად.</Data></item>
+        <item quantity="other"><Data>ეს მოწყობილობა ძალიან გაცხელდა.&lt;br>ეს აპლიკაცია დაიხურება&lt;font color=#FFCE16>&lt;b>%1$d წამში&lt;/b>&lt;/font>. მიმდინარე პროგრესი შეინახება ავტომატურად.</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="one"><Data>კამერის ვერსია, რომელსაც იყენებთ, არ არის თავსებადი თქვენი მოწყობილობის მოდელთან.&lt;br>აპლიკაცია დაიხურება &lt;font color=#FFCE16>&lt;b>%1$dწმ-ში&lt;/b>&lt;/font>. წაშალეთ კამერის განახლებები და კიდევ სცადეთ.</Data></item>
+        <item quantity="other"><Data>კამერის ვერსია, რომელსაც იყენებთ, არ არის თავსებადი თქვენი მოწყობილობის მოდელთან.&lt;br>აპლიკაცია დაიხურება &lt;font color=#FFCE16>&lt;b>%1$dწმ-ში&lt;/b>&lt;/font>. წაშალეთ კამერის განახლებები და კიდევ სცადეთ.</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="one">%1$d წთ</item>
+        <item quantity="other">%1$d წთ</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="one">%1$d წმ</item>
+        <item quantity="other">%1$d წმ</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="one">ჩართულია ტაიმერი (%1$d წმ). ფოტოები გადაეცემა ამ მოწყობილობას.</item>
+        <item quantity="other">ჩართულია ტაიმერი (%1$d წმ). ფოტოები გადაეცემა ამ მოწყობილობას.</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="one">წავშალო %1$d მონახაზი?</item>
+        <item quantity="other">წავშალო %1$d მონახაზი?</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="one">დაამატეთ %d-მდე ფილტრი</item>
+        <item quantity="other">დაამატეთ %d-მდე ფილტრი</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="one">წავშალო %d წინასწარ დაყენებული პარამეტრი ახლავე?</item>
+        <item quantity="other">წავშალო %d წინასწარ დაყენებული პარამეტრი ახლავე?</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="one">წაშლილია %d წინასწარ დაყენებული პარამეტრი</item>
+        <item quantity="other">წაშლილია %d წინასწარ დაყენებული პარამეტრი</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="one">გადატანილია %d წინასწარ დაყენებული პარამეტრი</item>
+        <item quantity="other">გადატანილია %d წინასწარ დაყენებული პარამეტრი</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="one">%dწმ</item>
+        <item quantity="other">%dწმ</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="one">%1$s წთ</item>
+        <item quantity="other">%1$s წთ</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="one">ლაივ მომენტის აღბეჭდვა %d წამით</item>
+        <item quantity="other">ლაივ მომენტის აღბეჭდვა %d წამით</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="one">ჩაწერეთ %d წამი</item>
+        <item quantity="other">ჩაწერეთ %d წამი</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="one">Withdraw (%d)</item>
+        <item quantity="other">Withdraw (%d)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="one">თქვენ შეგიძლიათ გადაიღოთ გაყინული ვიდოები მხოლოდ %d საგანი.</item>
+        <item quantity="other">თქვენ შეგიძლიათ გადაიღოთ გაყინული ვიდოები მხოლოდ %d საგანი.</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="one">%1$s ფოტო</item>
+        <item quantity="other">%1$s ფოტო</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="one">გადატანილია %d წინასწარ დაყენებული პარამეტრი</item>
+        <item quantity="other">გადატანილია %d წინასწარ დაყენებული პარამეტრი</item>
+    </plurals>
+</resources>

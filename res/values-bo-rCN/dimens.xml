@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cv5">300.0dp</dimen>
+    <dimen name="cv7">300.0dp</dimen>
+    <dimen name="cxp">80.0dp</dimen>
+    <dimen name="cxq">94.0dp</dimen>
+    <dimen name="cxu">8.0sp</dimen>
+    <dimen name="cxx">8.0sp</dimen>
+    <dimen name="d80">4.5dp</dimen>
+</resources>

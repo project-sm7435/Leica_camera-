@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/emj" android:color="@color/popup_select_color_lc" />
+    <corners android:radius="@dimen/dw_" />
+    <solid android:color="@android:color/transparent" />
+</shape>

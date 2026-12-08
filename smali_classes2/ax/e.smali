@@ -1,0 +1,25 @@
+.class public final Lax/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:LCl/g;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, LCl/g;
+
+    const-string v1, "NO_OWNER"
+
+    const/4 v2, 0x2
+
+    invoke-direct {v0, v1, v2}, LCl/g;-><init>(Ljava/lang/Object;I)V
+
+    sput-object v0, Lax/e;->a:LCl/g;
+
+    return-void
+.end method

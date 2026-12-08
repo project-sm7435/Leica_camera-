@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="c62">12.0dp</dimen>
+    <dimen name="du4">56.0dp</dimen>
+    <dimen name="e6l">0.70000005dp</dimen>
+    <dimen name="e9v">44.0dp</dimen>
+    <dimen name="eb9">4.0dp</dimen>
+    <dimen name="ebb">16.0dp</dimen>
+    <dimen name="ebd">94.0dp</dimen>
+    <dimen name="ebe">12.0dp</dimen>
+    <dimen name="ebf">70.0dp</dimen>
+    <dimen name="ebg">10.0dp</dimen>
+    <dimen name="ebj">14.0sp</dimen>
+    <dimen name="ecy">20.0dp</dimen>
+    <dimen name="edp">36.0dp</dimen>
+</resources>

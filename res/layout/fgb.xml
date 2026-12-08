@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.ui.widget.StrokeTextView android:textSize="@dimen/dyb" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/fgb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/dya" android:fontFamily="sans-serif-medium" app:b20="@color/alpha24_black" app:b21="@dimen/bqk" />
+    <ViewStub android:id="@id/second_screen_audio_zoom_indicator" android:layout="@layout/eyw" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

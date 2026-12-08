@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/parameter_description_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dno">
+        <ImageView android:id="@id/parameter_description_icon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:gravity="center_vertical" android:id="@id/parameter_description_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dnw" style="@style/if_" />
+    </LinearLayout>
+    <TextView android:id="@id/parameter_description_content" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dnu" android:layout_marginBottom="@dimen/dnr" android:layout_marginStart="@dimen/dnt" android:layout_marginEnd="@dimen/dns" style="@style/if9" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="15.0sp" android:id="@id/parameter_description_content_extra" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dnr" android:drawablePadding="@dimen/dnp" android:layout_marginStart="@dimen/dnt" android:layout_marginEnd="@dimen/dns" android:textFontWeight="500" app:z4="@drawable/ic_vector_download_desc" style="@style/if9" />
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/parameter_description_img" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dnu" android:layout_marginBottom="@dimen/dnr" />
+</LinearLayout>

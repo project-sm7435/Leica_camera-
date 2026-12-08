@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="i_r">发现新版本</string>
+    <string name="i_s">以后再说</string>
+    <string name="i_t">下载并更新</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center|bottom" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/bmg"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.TopAlertSlideSwitchButton android:layout_gravity="center|bottom" android:id="@id/beauty_mode_switch" android:layout_width="wrap_content" android:layout_height="@dimen/e8w" android:layout_marginBottom="@dimen/bmh" app:px="@dimen/e8s" app:a8q="#ffffff" app:a9g="true" app:b7_="@dimen/e38" app:b7r="@dimen/e8y" />
+    <View android:id="@id/focus_area_cl" android:background="@color/transparent" android:layout_width="@dimen/e38" android:layout_height="@dimen/bmg" />
+    <View android:id="@id/focus_area_or" android:background="@color/transparent" android:layout_width="@dimen/e38" android:layout_height="@dimen/bmg" android:layout_marginStart="@dimen/e38" />
+</FrameLayout>

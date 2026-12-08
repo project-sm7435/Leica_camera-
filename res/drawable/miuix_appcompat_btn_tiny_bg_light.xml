@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingLeft="@dimen/cy4" android:paddingTop="@dimen/cy5" android:paddingRight="@dimen/cy4" android:paddingBottom="@dimen/cy5"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/miuix_appcompat_btn_tiny_bg_light_smooth" />
+    <item android:drawable="@drawable/miuix_appcompat_btn_tiny_fg_light" />
+</layer-list>

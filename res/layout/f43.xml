@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageButton android:id="@id/lc_looks_btn_back" android:background="@color/transparent" android:layout_width="@dimen/chi" android:layout_height="@dimen/chi" android:layout_marginTop="@dimen/chh" android:src="@drawable/ic_vector_lc_looks_desc_back" android:scaleType="centerCrop" android:layout_marginStart="@dimen/chg" app:abe="parent" app:abi="parent" />
+    <LinearLayout android:id="@id/lc_looks_title_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ci6" app:aav="parent" app:abe="parent" app:abi="parent">
+        <TextView android:textSize="@dimen/ci7" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/lc_looks_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/ci5" />
+        <ImageView android:id="@id/lc_looks_icon" android:layout_width="@dimen/ci4" android:layout_height="@dimen/ci4" android:scaleType="centerCrop" />
+    </LinearLayout>
+    <ViewStub android:id="@id/lc_looks_content_container" android:layout_width="match_parent" android:layout_height="@dimen/chj" app:aaq="@id/lc_looks_bottom_container" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lc_looks_bottom_container" android:paddingTop="@dimen/chf" android:layout_width="match_parent" android:layout_height="@dimen/che" app:aap="parent" app:abe="parent">
+        <ImageButton android:id="@id/lc_looks_btn_prev" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vector_lc_looks_next" android:scaleType="centerCrop" android:layout_marginStart="@dimen/chg" app:abe="parent" app:abi="parent" />
+        <ImageView android:id="@id/lc_looks_icon_prev" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aap="@id/lc_looks_btn_prev" app:abd="@id/lc_looks_btn_prev" app:abi="@id/lc_looks_btn_prev" />
+        <ImageView android:id="@id/lc_looks_icon_next" android:layout_width="wrap_content" android:layout_height="wrap_content" app:aap="@id/lc_looks_btn_next" app:aaw="@id/lc_looks_btn_next" app:abi="@id/lc_looks_btn_next" />
+        <ImageButton android:id="@id/lc_looks_btn_next" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vector_lc_looks_next" android:scaleType="centerCrop" android:scaleX="-1.0" android:layout_marginEnd="@dimen/chg" app:aav="parent" app:abi="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

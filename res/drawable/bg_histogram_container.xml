@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/cdt" />
+    <padding android:left="@dimen/cdv" android:top="@dimen/cdv" android:right="@dimen/cdv" android:bottom="@dimen/cdv" />
+    <stroke android:width="@dimen/cdv" android:color="#4dffffff" />
+    <solid android:color="#1a000000" />
+</shape>

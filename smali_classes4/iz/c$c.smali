@@ -1,0 +1,109 @@
+.class public final Liz/c$c;
+.super Ljava/util/AbstractCollection;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Liz/c;->values()Ljava/util/Collection;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/util/AbstractCollection<",
+        "TV;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Liz/c;
+
+
+# direct methods
+.method public constructor <init>(Liz/c;)V
+    .locals 0
+
+    iput-object p1, p0, Liz/c$c;->a:Liz/c;
+
+    invoke-direct {p0}, Ljava/util/AbstractCollection;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final clear()V
+    .locals 0
+
+    iget-object p0, p0, Liz/c$c;->a:Liz/c;
+
+    invoke-virtual {p0}, Liz/c;->clear()V
+
+    return-void
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 0
+
+    iget-object p0, p0, Liz/c$c;->a:Liz/c;
+
+    invoke-virtual {p0, p1}, Liz/c;->containsValue(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "TV;>;"
+        }
+    .end annotation
+
+    iget-object p0, p0, Liz/c$c;->a:Liz/c;
+
+    iget-object p0, p0, Liz/c;->g:Liz/c$f;
+
+    if-eqz p0, :cond_0
+
+    new-instance v0, Liz/c$f$d;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {v0, p0}, Liz/c$f$a;-><init>(Liz/c$f;)V
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Liz/c$g$d;
+
+    check-cast p0, Liz/c$g;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {v0, p0}, Liz/c$g$a;-><init>(Liz/c$g;)V
+
+    return-object v0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    iget-object p0, p0, Liz/c$c;->a:Liz/c;
+
+    invoke-virtual {p0}, Liz/c;->size()I
+
+    move-result p0
+
+    return p0
+.end method

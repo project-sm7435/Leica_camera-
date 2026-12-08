@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="fj6">
+        <item quantity="one">Focalisé. %d visage détecté</item>
+        <item quantity="other">Focus. %d visages détectés</item>
+    </plurals>
+    <plurals name="fj7">
+        <item quantity="one">%d photo en rafale</item>
+        <item quantity="other">%d photos en rafale</item>
+    </plurals>
+    <plurals name="fj8">
+        <item quantity="one">Intervalle : %d seconde</item>
+        <item quantity="other">Intervalle : %d secondes</item>
+    </plurals>
+    <plurals name="fj9">
+        <item quantity="one">Durée : %d minute</item>
+        <item quantity="other">Durée : %d minutes</item>
+    </plurals>
+    <plurals name="fj_">
+        <item quantity="one">Vitesse : %d X</item>
+        <item quantity="other">Vitesse : %d X</item>
+    </plurals>
+    <plurals name="fja">
+        <item quantity="one">Durée: %d seconde</item>
+        <item quantity="other">Durée: %d secondes</item>
+    </plurals>
+    <plurals name="fjb">
+        <item quantity="one">%d caractère saisi.</item>
+        <item quantity="other">%d caractères saisis.</item>
+    </plurals>
+    <plurals name="fjc">
+        <item quantity="one">"Saisir jusqu'à %d caractère."</item>
+        <item quantity="other">"Saisir jusqu'à %d caractères."</item>
+    </plurals>
+    <plurals name="fjd">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="fje">
+        <item quantity="one">"Vous pouvez connecter jusqu'à %d caméra au même réseau"</item>
+        <item quantity="other">"Vous pouvez connecter jusqu'à %d caméras au même réseau"</item>
+    </plurals>
+    <plurals name="fjf">
+        <item quantity="one">"Vous pouvez connecter jusqu'à %d moniteur au même réseau"</item>
+        <item quantity="other">"Vous pouvez connecter jusqu'à %d moniteurs au même réseau"</item>
+    </plurals>
+    <plurals name="fjg">
+        <item quantity="one">"Vous pouvez créer jusqu'à %d clone à la fois."</item>
+        <item quantity="other">"Vous pouvez créer jusqu'à %d clones à la fois."</item>
+    </plurals>
+    <plurals name="fjh">
+        <item quantity="one"><Data>Impossible de se connecter à la caméra.&lt;br>Cette application sera fermée dans &lt;font color=#FFCE16>&lt;b>%1$d sec&lt;/b>&lt;/font>. Après cela, attendez une minute ou deux et réessayez.</Data></item>
+        <item quantity="other"><Data>Impossible de se connecter à la caméra.&lt;br>Cette application sera fermée dans &lt;font color=#FFCE16>&lt;b>%1$d sec&lt;/b>&lt;/font>. Après cela, attendez une minute ou deux et réessayez.</Data></item>
+    </plurals>
+    <plurals name="fji">
+        <item quantity="one"><Data>"Cet appareil est trop chaud maintenant.&lt;br>L'application sera fermée dans &lt;font color=#FFCE16>&lt;b>%1$d sec&lt;/b>&lt;/font>. La progression actuelle a été enregistrée automatiquement."</Data></item>
+        <item quantity="other"><Data>"Cet appareil est trop chaud maintenant.&lt;br>L'application sera fermée dans &lt;font color=#FFCE16>&lt;b>%1$d sec&lt;/b>&lt;/font>. La progression actuelle a été enregistrée automatiquement."</Data></item>
+    </plurals>
+    <plurals name="fjj">
+        <item quantity="one"><Data>"La version de l'Appareil photo que vous utilisez n'est pas compatible avec le modèle de votre appareil.&lt;br>L'application se fermera dans &lt;font color=#FFCE16>&lt;b>%1$d s&lt;/b>&lt;/font>. Désinstaller les mises à jour de l'Appareil photo et réessayer."</Data></item>
+        <item quantity="other"><Data>"La version de l'Appareil photo que vous utilisez n'est pas compatible avec le modèle de votre appareil.&lt;br>L'application se fermera dans &lt;font color=#FFCE16>&lt;b>%1$d s&lt;/b>&lt;/font>. Désinstaller les mises à jour de l'Appareil photo et réessayer."</Data></item>
+    </plurals>
+    <plurals name="fjk">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="fjl">
+        <item quantity="one">%1$d sec</item>
+        <item quantity="other">%1$d secs</item>
+    </plurals>
+    <plurals name="fjm">
+        <item quantity="one">Minuteur activé (%1$d seconde). Les photos seront transférées sur cet appareil.</item>
+        <item quantity="other">Minuteur activé (%1$d secondes). Les photos seront transférées sur cet appareil.</item>
+    </plurals>
+    <plurals name="fjn">
+        <item quantity="one">Supprimer %1$d brouillon ?</item>
+        <item quantity="other">Supprimer %1$d brouillons ?</item>
+    </plurals>
+    <plurals name="fjo">
+        <item quantity="one">"Ajouter jusqu'à %d réglage"</item>
+        <item quantity="other">"Ajouter jusqu'à %d réglages"</item>
+    </plurals>
+    <plurals name="fjp">
+        <item quantity="one">Supprimer %d présélection maintenant ?</item>
+        <item quantity="other">Supprimer %d présélections maintenant ?</item>
+    </plurals>
+    <plurals name="fjq">
+        <item quantity="one">%d présélection supprimé</item>
+        <item quantity="other">%d présélections supprimés</item>
+    </plurals>
+    <plurals name="fjr">
+        <item quantity="one">%d présélection importé</item>
+        <item quantity="other">%d présélections importés</item>
+    </plurals>
+    <plurals name="fjs">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="fjt">
+        <item quantity="one">%d s</item>
+        <item quantity="other">%d s</item>
+    </plurals>
+    <plurals name="fju">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="fjv">
+        <item quantity="one">"Capture d'un moment en direct, jusqu'à %d seconde"</item>
+        <item quantity="other">"Capture d'un moment en direct, jusqu'à %d secondes"</item>
+    </plurals>
+    <plurals name="fjw">
+        <item quantity="one">Enregistrement %d seconde</item>
+        <item quantity="other">Enregistrement %d secondes</item>
+    </plurals>
+    <plurals name="fjx">
+        <item quantity="one">Retirer (%d)</item>
+        <item quantity="other">Retirer (%d)</item>
+    </plurals>
+    <plurals name="fjy">
+        <item quantity="one">"Vous ne pouvez enregistrer des vidéos de temps de figer qu'avec %d objet."</item>
+        <item quantity="other">"Vous ne pouvez enregistrer des vidéos de temps de figer qu'avec %d objets."</item>
+    </plurals>
+    <plurals name="fjz">
+        <item quantity="one">%1$s photo</item>
+        <item quantity="other">%1$s photos</item>
+    </plurals>
+    <plurals name="fk0">
+        <item quantity="one">%d préréglage importé</item>
+        <item quantity="other">%d préréglages importés</item>
+    </plurals>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/epp" android:paddingVertical="4.0dp">
+        <EditText android:layout_gravity="center" android:id="@id/edit_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:imeOptions="actionDone" android:paddingEnd="@dimen/eom" android:fallbackLineSpacing="false" style="@style/isv" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/eq1" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/preference_watermark_greeting_list_title_color" android:id="@id/history_label" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hmj" android:layout_marginStart="@dimen/epi" app:aap="parent" app:abe="parent" app:abi="parent" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/preference_watermark_custom_text_clear_color" android:id="@id/button_clear_history" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i8p" android:layout_marginEnd="@dimen/epi" app:aap="parent" app:aav="parent" app:abi="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/history_list_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:overScrollMode="never" android:paddingStart="@dimen/epi" android:paddingEnd="@dimen/epp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,31 @@
+.class public final Lz3/k0;
+.super Landroid/view/ViewOutlineProvider;
+.source "SourceFile"
+
+
+# virtual methods
+.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
+    .locals 1
+
+    const-string/jumbo p0, "view"
+
+    invoke-static {p1, p0}, Lwv/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p0, "outline"
+
+    invoke-static {p2, p0}, Lwv/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    move-result p0
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result p1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p2, v0, v0, p0, p1}, Landroid/graphics/Outline;->setRect(IIII)V
+
+    return-void
+.end method

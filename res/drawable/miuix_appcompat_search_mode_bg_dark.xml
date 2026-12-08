@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:paddingMode="stack"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <padding android:left="@dimen/d59" android:top="@dimen/d5a" android:right="@dimen/d59" android:bottom="@dimen/d5_" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/bwc"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/bwd" android:textColor="@android:color/white" android:id="@id/guide_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ha7" />
+    <TextView android:textSize="@dimen/bw_" android:textColor="@color/white_alpha_60" android:id="@id/guide_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bw9" />
+    <androidx.cardview.widget.CardView android:id="@id/video_cardview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bwh" app:nd="@color/composition_guide_dialog_bg_color" app:nh="0.0dp">
+        <com.android.camera.ui.TextureVideoView android:id="@id/video_view" android:layout_width="@dimen/bwi" android:layout_height="@dimen/bwg" />
+    </androidx.cardview.widget.CardView>
+    <ImageView android:id="@id/close_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bwa" android:contentDescription="@string/fp_" />
+</LinearLayout>

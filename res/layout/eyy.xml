@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center|top" android:layout_width="@dimen/efc" android:layout_height="@dimen/eeu"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/img_root" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.android.camera.ui.ColorImageView android:layout_gravity="center_horizontal" android:id="@id/main_image" android:visibility="gone" android:layout_width="@dimen/ech" android:layout_height="@dimen/ech" android:scaleType="centerInside" />
+            <com.android.camera.ui.ColorImageView android:layout_gravity="center_horizontal" android:id="@id/label_image" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/eez" android:scaleType="centerInside" />
+        </FrameLayout>
+        <RelativeLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.android.camera.ui.ScrollTextview android:textSize="@dimen/ef8" android:textColor="@color/white_alpha_48" android:gravity="center_horizontal" android:id="@id/label_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:maxLines="3" android:layout_centerHorizontal="true" android:fallbackLineSpacing="false" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

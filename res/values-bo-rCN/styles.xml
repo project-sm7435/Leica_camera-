@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="irp" parent="@android:style/Widget.Button">
+        <item name="android:textAppearance">@style/ih5</item>
+        <item name="android:textSize">@dimen/cy3</item>
+        <item name="android:textColor">?b6h</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">?me</item>
+        <item name="android:maxWidth">@dimen/cy0</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:elegantTextHeight">true</item>
+        <item name="android:fallbackLineSpacing">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="a99">true</item>
+    </style>
+    <style name="ixz" parent="@style/iss">
+        <item name="android:textColor">?android:editTextColor</item>
+        <item name="android:textColorHint">?zq</item>
+        <item name="android:gravity">end|center</item>
+        <item name="aia">1.25</item>
+        <item name="ais">@dimen/d6o</item>
+    </style>
+    <style name="iyc">
+        <item name="android:textSize">@dimen/d7h</item>
+        <item name="android:textColor">?st</item>
+        <item name="android:scrollbars">none</item>
+        <item name="android:fontFamily">@string/h1l</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:fallbackLineSpacing">true</item>
+    </style>
+</resources>

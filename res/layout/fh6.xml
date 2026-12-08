@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.visual.check.VisualCheckBox android:gravity="center" android:id="@id/fh6" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/ebg"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.visual.check.BorderLayout android:gravity="center" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:p8="@drawable/top_choice_popup_checked_border">
+        <miuix.smooth.SmoothFrameLayout2 android:layout_width="wrap_content" android:layout_height="wrap_content" android:radius="@dimen/ebe">
+            <ImageView android:id="@id/top_choice_popup_item_image" android:layout_width="@dimen/ebf" android:layout_height="@dimen/ebd" android:foreground="@drawable/top_choice_popup_mask" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+            <ImageView android:layout_gravity="center|bottom" android:id="@id/top_choice_popup_item_icon" android:layout_width="@dimen/eaz" android:layout_height="@dimen/eaz" />
+        </miuix.smooth.SmoothFrameLayout2>
+    </miuix.visual.check.BorderLayout>
+</miuix.visual.check.VisualCheckBox>

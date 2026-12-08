@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.camera.guide.Banner android:layout_gravity="center_horizontal" android:id="@id/banner" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="yes">
+        <ImageView android:id="@id/ai_pose_guide_ref_collapse" android:focusable="false" android:layout_width="@dimen/bgy" android:layout_height="@dimen/bgy" android:scaleType="centerCrop" android:contentDescription="@null" />
+    </com.android.camera.guide.Banner>
+    <View android:id="@id/dismiss_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/bgo" />
+</LinearLayout>

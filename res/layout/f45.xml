@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/black" android:paddingTop="@dimen/chk" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/lc_lens_effect_image" android:layout_width="match_parent" android:layout_height="@dimen/ci0" android:scaleType="centerCrop" app:aaq="@id/lc_lens_desc_layout" app:abi="parent" />
+    <com.android.camera.ui.SideFadingLayout android:id="@id/lc_lens_desc_layout" android:layout_width="match_parent" android:layout_height="@dimen/chy" android:layout_marginTop="@dimen/ci1" app:abh="@id/lc_lens_effect_image">
+        <androidx.core.widget.NestedScrollView android:id="@id/lc_lens_desc_container" android:paddingBottom="@dimen/chv" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="ifContentScrolls">
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/legendary_mode_desc_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_marginVertical="@dimen/chx" />
+                <TextView android:textSize="@dimen/ci3" android:textColor="@color/white_alpha_50" android:layout_gravity="center_horizontal" android:id="@id/lc_lens_desc" android:layout_width="@dimen/chz" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.2" android:lineHeight="@dimen/ci2" />
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/lc_lens_desc_icon" android:layout_width="@dimen/chw" android:layout_height="@dimen/chw" android:layout_marginTop="@dimen/chx" android:src="@drawable/lc_looks_lens_desc_image" android:scaleType="centerCrop" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </com.android.camera.ui.SideFadingLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

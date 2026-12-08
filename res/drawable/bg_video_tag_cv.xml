@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/ejw" />
+            <size android:height="@dimen/ejw" android:width="@dimen/ejw" />
+            <stroke android:width="@dimen/ejm" android:color="@color/recom_top_tip_bg_color_cv" />
+        </shape>
+    </item>
+    <item android:left="@dimen/ejs" android:top="@dimen/ejs" android:right="@dimen/ejs" android:bottom="@dimen/ejs">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/ejw" />
+            <size android:height="@dimen/ejw" android:width="@dimen/ejw" />
+            <stroke android:width="@dimen/ejm" android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

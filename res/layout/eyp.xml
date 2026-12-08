@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ai_effect_item_selected_indicator" android:background="@drawable/bg_ai_effect_item_selected" android:focusable="false" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" />
+    <com.android.camera.ui.NormalRoundView android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/bg4" app:asf="@dimen/bfy">
+        <ImageView android:id="@id/ai_effect_item_image" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+        <TextureView android:id="@id/ai_effect_item_realtime" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@null" />
+        <TextView android:textSize="@dimen/bg1" android:textColor="#ffffff" android:layout_gravity="start|bottom" android:id="@id/ai_effect_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/bg0" android:includeFontPadding="false" android:layout_marginStart="@dimen/bg0" android:layout_marginEnd="@dimen/bg0" />
+    </com.android.camera.ui.NormalRoundView>
+</FrameLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ai_tip_content" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ai_tip_title_row" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ai_tip_leading_icon" android:visibility="gone" android:layout_width="@dimen/biq" android:layout_height="@dimen/biq" android:src="@drawable/ic_ai_smart_creation_tip" android:contentDescription="@null" android:layout_marginEnd="@dimen/bip" />
+            <ImageView android:id="@id/ai_tip_result_icon" android:visibility="gone" android:layout_width="@dimen/biv" android:layout_height="@dimen/biv" android:src="@drawable/ic_ai_smart_creation_tip_new" android:contentDescription="@null" android:layout_marginEnd="@dimen/biu" />
+            <TextView android:textSize="@dimen/biy" android:textColor="@color/white" android:id="@id/ai_tip_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gls" android:textDirection="ltr" />
+            <ImageView android:id="@id/ai_tip_trailing_icon" android:layout_width="@dimen/biq" android:layout_height="@dimen/biq" android:src="@drawable/ic_ai_smart_creation_tip" android:contentDescription="@null" android:layout_marginStart="@dimen/bj2" />
+            <ImageView android:id="@id/ai_tip_dropdown_arrow" android:background="@drawable/bg_ai_tip_arrow" android:padding="@dimen/bih" android:visibility="gone" android:layout_width="@dimen/bif" android:layout_height="@dimen/bif" android:src="@drawable/ic_ai_tip_dropdown_arrow" android:contentDescription="@null" android:layout_marginStart="@dimen/big" />
+        </LinearLayout>
+        <ScrollView android:id="@id/ai_tip_desc_scroll" android:scrollbars="none" android:fadingEdgeLength="@dimen/bii" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bim" android:layout_marginBottom="@dimen/bik" android:fillViewport="true" android:overScrollMode="never" android:requiresFadingEdge="vertical" android:layout_marginEnd="@dimen/bil">
+            <TextView android:textSize="@dimen/bin" android:textColor="@color/white" android:id="@id/ai_tip_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="ltr" android:lineHeight="@dimen/bij" />
+        </ScrollView>
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/ai_tip_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/bij" android:layout_marginTop="@dimen/bim" android:layout_marginBottom="@dimen/bik" android:scaleType="fitCenter" android:adjustViewBounds="true" app:ads="false" app:ae3="true" app:ae5="@raw/anim_ai_detect_loading" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="end|top" android:id="@id/ai_tip_scroll_bar" android:visibility="gone" android:layout_width="@dimen/bix" android:layout_height="@dimen/biw" android:src="@drawable/ic_ai_tip_scroll_bar" android:contentDescription="@null" />
+</merge>

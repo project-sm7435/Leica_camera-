@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/panel_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/overflow_item_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dk0" app:aaq="@id/panel_tab_layout" app:aav="parent" app:abe="parent" style="@style/iig" />
+    <com.google.android.material.tabs.TabLayout android:id="@id/panel_tab_layout" android:layout_width="wrap_content" android:layout_height="@dimen/bp6" app:aaq="@id/panel_view_pager" app:aav="parent" app:abe="parent" app:b46="@null" app:b49="0.0dp" app:b4h="scrollable" app:b4k="0.0dp" app:b4l="0.0dp" app:b4n="@null" style="@style/ish" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/panel_view_pager" android:focusable="false" android:clipChildren="false" android:layout_width="0.0dp" android:layout_height="0.0dp" app:aap="parent" app:aav="parent" app:abe="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

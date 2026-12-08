@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/white" android:clipChildren="false" android:layout_width="@dimen/c4a" android:layout_height="@dimen/c4a" android:layout_marginTop="@dimen/c4_"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/emotion_item_img" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:cropToPadding="true" />
+    <CheckBox android:theme="@style/ig3" android:layout_gravity="end|bottom" android:id="@id/emotion_item_sel_checkbox" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/c4h" android:layout_marginEnd="@dimen/c4h" />
+</FrameLayout>

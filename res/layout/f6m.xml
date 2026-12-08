@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/search_result" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/search_history_root" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/dvw">
+        <TextView android:textSize="@dimen/dvx" android:textColor="@color/search_history_text_color" android:id="@id/history_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hv4" android:layout_marginStart="@dimen/dw5" app:ab9="@id/search_history_root" app:abi="@id/search_history_root" />
+        <com.google.android.flexbox.FlexboxLayout android:id="@id/search_history_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dw0" android:layout_marginStart="@dimen/dvz" app:id="flex_start" app:a33="wrap" app:a_k="flex_start" app:ab9="@id/search_history_root" app:abh="@id/history_text" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/search_result_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.fragment.app.FragmentContainerView android:id="@id/search_list_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/no_result" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dw6" android:src="@drawable/ic_no_result_img" android:contentDescription="@string/hv5" app:aaq="@id/no_result_text" app:ab9="@id/no_result" app:abc="@id/no_result" />
+            <TextView android:textSize="@dimen/dw8" android:textColor="@color/white_alpha_50" android:id="@id/no_result_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dw7" android:text="@string/hv5" app:aaq="@id/custom_button" app:ab9="@id/no_result" app:abc="@id/no_result" />
+            <TextView android:textSize="@dimen/dvu" android:textColor="@color/white_alpha_80" android:gravity="center" android:id="@id/custom_button" android:background="@drawable/custom_background" android:layout_width="@dimen/dvv" android:layout_height="@dimen/dvt" android:text="@string/hv2" app:aap="@id/no_result" app:ab9="@id/no_result" app:abc="@id/no_result" app:abi="@id/no_result" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</FrameLayout>

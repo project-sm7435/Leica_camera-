@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.nestedheader.widget.NestedScrollingLayout android:layout_width="match_parent" android:layout_height="match_parent" app:au4="@id/music_recycler_view"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/ck3" android:gravity="start|center" android:id="@id/secondary_title" android:layout_width="match_parent" android:layout_height="@dimen/ck1" android:layout_marginHorizontal="@dimen/ck2" />
+    <miuix.recyclerview.widget.RecyclerView android:id="@id/music_recycler_view" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ck1" />
+    <LinearLayout android:gravity="center" android:id="@id/music_updating_layout" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:layout_width="@dimen/dip" android:layout_height="@dimen/dip" android:indeterminateDrawable="@drawable/live_music_loading" style="?android:progressBarStyleLarge" />
+        <TextView android:textColor="@color/day_night_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/guc" android:alpha="0.6" android:layout_marginStart="@dimen/dj4" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/music_network_exception" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:background="@drawable/ic_live_music_network_exception" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/diu" android:textColor="@color/day_night_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/div" android:text="@string/gto" android:alpha="0.6" />
+    </LinearLayout>
+</miuix.nestedheader.widget.NestedScrollingLayout>

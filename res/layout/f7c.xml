@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.ui.base.top.ui.topbar.view.MenuIndicatorView android:id="@id/iv_top_bar_show_more" android:layout_width="@dimen/eaz" android:layout_height="@dimen/eaz" android:layout_marginHorizontal="20.0dp" app:aap="parent" app:aaw="@id/rv_right_panel" app:abd="@id/rv_left_panel" app:abi="parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_left_panel" android:layout_width="0.0dp" android:layout_height="0.0dp" app:aap="parent" app:aaw="@id/iv_top_bar_show_more" app:abe="parent" app:abi="parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_right_panel" android:layout_width="0.0dp" android:layout_height="0.0dp" app:aap="parent" app:aav="parent" app:abd="@id/iv_top_bar_show_more" app:abi="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

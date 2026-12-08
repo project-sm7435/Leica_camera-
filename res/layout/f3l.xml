@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/filter_view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:layout_gravity="center|bottom" android:id="@id/filter_indicator_layout" android:layout_width="wrap_content" android:layout_height="@dimen/c98" android:layout_marginBottom="@dimen/c99">
+        <com.android.camera.guide.AnimCircleIndicator android:layout_gravity="center|bottom" android:id="@id/filter_indicator" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/c95" />
+    </FrameLayout>
+    <com.android.camera.ui.SideFadingLayout android:layout_gravity="center|bottom" android:id="@id/filter_name_edge_layout" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/c9b">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/filter_name_list" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="@dimen/c8v" android:overScrollMode="never" />
+    </com.android.camera.ui.SideFadingLayout>
+</FrameLayout>

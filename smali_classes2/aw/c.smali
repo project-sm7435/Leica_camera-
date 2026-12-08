@@ -1,0 +1,124 @@
+.class public final Law/c;
+.super Lwv/n;
+.source "SourceFile"
+
+# interfaces
+.implements Lvv/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lwv/n;",
+        "Lvv/a<",
+        "LCw/F;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Law/d;
+
+.field public final synthetic b:LMv/b0;
+
+.field public final synthetic c:Law/a;
+
+.field public final synthetic d:LCw/d0;
+
+.field public final synthetic e:Lcw/j;
+
+
+# direct methods
+.method public constructor <init>(Law/d;LMv/b0;Law/a;LCw/d0;Lcw/j;)V
+    .locals 0
+
+    iput-object p1, p0, Law/c;->a:Law/d;
+
+    iput-object p2, p0, Law/c;->b:LMv/b0;
+
+    iput-object p3, p0, Law/c;->c:Law/a;
+
+    iput-object p4, p0, Law/c;->d:LCw/d0;
+
+    iput-object p5, p0, Law/c;->e:Lcw/j;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lwv/n;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 14
+
+    iget-object v0, p0, Law/c;->a:Law/d;
+
+    iget-object v0, v0, Law/d;->d:LCw/g0;
+
+    iget-object v1, p0, Law/c;->d:LCw/d0;
+
+    invoke-interface {v1}, LCw/d0;->o()LMv/h;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, LMv/h;->q()LCw/N;
+
+    move-result-object v1
+
+    :goto_0
+    move-object v6, v1
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :goto_1
+    iget-object v2, p0, Law/c;->c:Law/a;
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v3, 0x0
+
+    const/16 v7, 0x1f
+
+    invoke-static/range {v2 .. v7}, Law/a;->a(Law/a;Law/b;ZLjava/util/Set;LCw/N;I)Law/a;
+
+    move-result-object v8
+
+    iget-object v1, p0, Law/c;->e:Lcw/j;
+
+    invoke-interface {v1}, Lcw/j;->t()Z
+
+    move-result v10
+
+    const/4 v9, 0x0
+
+    const/16 v13, 0x3b
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    invoke-static/range {v8 .. v13}, Law/a;->a(Law/a;Law/b;ZLjava/util/Set;LCw/N;I)Law/a;
+
+    move-result-object v1
+
+    iget-object p0, p0, Law/c;->b:LMv/b0;
+
+    invoke-virtual {v0, p0, v1}, LCw/g0;->b(LMv/b0;Law/a;)LCw/F;
+
+    move-result-object p0
+
+    return-object p0
+.end method

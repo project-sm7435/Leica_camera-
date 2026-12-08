@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/da0" />
+            <padding android:left="@dimen/cye" android:top="@dimen/cyh" android:right="@dimen/cye" android:bottom="@dimen/cyh" />
+            <solid android:color="?tw" />
+        </shape>
+    </item>
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/da0" />
+            <padding android:left="@dimen/cye" android:top="@dimen/cyh" android:right="@dimen/cye" android:bottom="@dimen/cyh" />
+            <solid android:color="?t2" />
+        </shape>
+    </item>
+</selector>

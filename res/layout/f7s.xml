@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.camera.fragment.videoprompter.VideoPrompterAdjustLayout android:layout_gravity="center|bottom" android:clickable="true" android:layout_width="@dimen/eig" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.ui.blur.BlurBackgroundView android:id="@id/adjust_blur_background" android:layout_width="match_parent" android:layout_height="match_parent" app:asf="@dimen/edp" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/rotateLayout" android:layout_width="match_parent" android:layout_height="@dimen/eiw">
+        <LinearLayout android:orientation="vertical" android:id="@id/adjust_text_size_container" android:layout_width="match_parent" android:layout_height="@dimen/ehh" android:paddingVertical="@dimen/ehj">
+            <TextView android:textSize="@dimen/ehi" android:textColor="@color/white" android:id="@id/adjust_text_size_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i6_" android:paddingStart="@dimen/eiy" android:paddingEnd="@dimen/eiy" />
+            <micamx.compat.ui.miuix.widget.HyperProgressSeekBar android:id="@id/adjust_text_size_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ehj" android:layout_marginStart="@dimen/eiy" android:layout_marginEnd="@dimen/eiy" app:ys="true" app:a_w="@color/white_alpha_48" app:arj="@color/transparent" app:ary="@color/white" app:arz="@dimen/e1a" app:awf="true" app:b_i="true" style="@style/iye" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/adjust_text_speed_container" android:layout_width="match_parent" android:layout_height="@dimen/ehl" android:paddingVertical="@dimen/ehj">
+            <TextView android:textSize="@dimen/ehi" android:textColor="@color/white" android:id="@id/adjust_text_speed_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/i6a" android:paddingStart="@dimen/eiy" android:paddingEnd="@dimen/eiy" />
+            <micamx.compat.ui.miuix.widget.HyperProgressSeekBar android:id="@id/adjust_text_speed_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ehj" android:layout_marginStart="@dimen/eiy" android:layout_marginEnd="@dimen/eiy" app:ys="true" app:a_w="@color/white_alpha_48" app:arj="@color/transparent" app:ary="@color/white" app:arz="@dimen/e1a" app:awf="true" app:b_i="true" style="@style/iye" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/adjust_switch_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/ehn" android:paddingStart="@dimen/eiy" android:paddingEnd="@dimen/eiy">
+            <TextView android:textSize="@dimen/ehi" android:textColor="@color/white" android:id="@id/switch_description_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/hp7" android:layout_weight="1.0" />
+            <Switch android:id="@id/adjust_second_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:thumb="@drawable/switch_thumb" android:track="@drawable/switch_track" android:showText="false" />
+        </LinearLayout>
+    </LinearLayout>
+</com.android.camera.fragment.videoprompter.VideoPrompterAdjustLayout>

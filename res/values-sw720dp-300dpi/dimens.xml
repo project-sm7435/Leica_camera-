@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bp_">14.0dp</dimen>
+    <dimen name="bpf">52.5dp</dimen>
+    <dimen name="bpt">7.0dp</dimen>
+    <dimen name="c1k">369.14844dp</dimen>
+    <dimen name="c1m">25.0dp</dimen>
+    <dimen name="c1q">120.0dp</dimen>
+    <dimen name="c1u">0.0dp</dimen>
+    <dimen name="c83">76.48999dp</dimen>
+    <dimen name="car">60.0dp</dimen>
+    <dimen name="cr2">72.95999dp</dimen>
+    <dimen name="ctv">28.0dp</dimen>
+    <dimen name="dkb">119.76999dp</dimen>
+    <dimen name="dmj">85.79999dp</dimen>
+    <dimen name="dxa">568.0dp</dimen>
+</resources>

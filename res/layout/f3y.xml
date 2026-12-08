@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.xiaomi.camera.mode.doc.ui.widgets.PrivacyWatermarkView android:id="@id/privacy_watermark_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.xiaomi.camera.mode.doc.ui.widgets.IDCardViewV2 android:orientation="vertical" android:id="@id/id_card_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include android:id="@id/ffk" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/ffk" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/layout_card_select" android:background="@drawable/bg_id_card_selector" android:paddingTop="@dimen/cem" android:paddingBottom="@dimen/cem" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ce7" android:minHeight="@dimen/cel" android:contentDescription="@string/g4k" android:paddingStart="@dimen/ce7" android:paddingEnd="@dimen/ce7">
+        <TextView android:textSize="@dimen/cen" android:textColor="@color/black" android:gravity="center" android:id="@id/id_card_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fum" />
+        <ImageView android:layout_width="8.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_card_arrow_right" android:contentDescription="@string/g4k" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/ceh" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/hint" android:padding="2.0dp" android:focusable="true" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/ceg" android:text="@string/go0" android:importantForAccessibility="yes" android:textAlignment="center" />
+</FrameLayout>
