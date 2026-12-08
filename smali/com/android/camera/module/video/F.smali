@@ -142,7 +142,7 @@
 
     move-result-object v1
 
-    const v3, 0x2160ec0
+    const v3, 0x2faf080
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -156,7 +156,7 @@
 
     move-result-object v1
 
-    const v3, 0x3473bc0
+    const v3, 0x47868c0
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -170,7 +170,7 @@
 
     move-result-object v1
 
-    const v3, 0x4c4b400
+    const v3, 0xd1cef00
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
