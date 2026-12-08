@@ -73,9 +73,9 @@
 
     const/4 v5, 0x2
 
-    const/16 v6, 0x60
+    const/16 v6, 0x64
 
-    const/16 v7, 0x5f
+    const/16 v7, 0x64
 
     invoke-direct {v3, v4, v5, v6, v7}, LE1/M3;-><init>(Ljava/lang/String;III)V
 
