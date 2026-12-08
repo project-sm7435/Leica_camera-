@@ -122,7 +122,7 @@
     <uses-permission android:name="com.android.camera.permission.DebugProvider"/>
     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/iym" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:fullBackupContent="@xml/iyl" android:hardwareAccelerated="true" android:icon="@mipmap/fj5" android:label="@string/g2k" android:largeHeap="true" android:name="com.android.camera.CameraAppImpl" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/inn">
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/iym" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:fullBackupContent="@xml/iyl" android:hardwareAccelerated="true" android:icon="@mipmap/eoj" android:label="@string/g2k" android:largeHeap="true" android:name="com.android.camera.CameraAppImpl" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/inn">
         <provider android:authorities="com.android.camera.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
             <meta-data android:name="com.xiaomi.camera.cloudconfig.CloudConfigInitializer" android:value="androidx.startup"/>
             <meta-data android:name="com.xiaomi.camera.cta.requester.CTAInitializer" android:value="androidx.startup"/>

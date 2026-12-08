@@ -17099,8 +17099,8 @@
     <public type="menu" name="fj2" id="0x7f100000" />
     <public type="menu" name="fj3" id="0x7f100001" />
     <public type="menu" name="fj4" id="0x7f100002" />
-    <public type="mipmap" name="fj5" id="0x7f110000" />
-    <public type="mipmap" name="fj5_fg" id="0x7f110001" />
+    <public type="mipmap" name="eoj" id="0x7f110000" />
+    <public type="mipmap" name="eoj_fg" id="0x7f110001" />
     <public type="plurals" name="fj6" id="0x7f12000a" />
     <public type="plurals" name="fj7" id="0x7f12000b" />
     <public type="plurals" name="fj8" id="0x7f12000c" />
