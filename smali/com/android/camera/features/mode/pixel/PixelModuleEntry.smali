@@ -67,11 +67,30 @@
 
     move-result v1
 
+    const-string v1, "ro.product.odm.brand"
+
+    const-string v2, ""
+
+    invoke-static {v1, v2}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "POCO"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v1
+
     if-eqz v1, :cond_0
 
-    sget v1, LRh/e;->module_name_pixel_xxxm:I
+    const v1, 0x7f141455
 
     goto :goto_0
+
+    :cond_0
+    const v1, 0x7f141457
+
+    :goto_0
 
     :cond_0
     sget v1, LRh/e;->module_name_pixel:I
@@ -139,37 +158,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-boolean p0, LPe/b;->j:Z
-
-    sget-object p0, LPe/b$b;->a:LPe/b;
-
-    invoke-virtual {p0}, LPe/b;->p()I
-
-    move-result v0
-
-    if-lez v0, :cond_1
-
-    iget-object p0, p0, LPe/b;->e:L蹈蹄蹆踅蹆蹂踅蹏蹎蹝蹂蹈蹎踅蹈蹄蹆蹆蹄蹅踅蹨蹄蹆蹆蹄蹅;
-
-    invoke-virtual {p0}, L蹈蹄蹆踅蹆蹂踅蹏蹎蹝蹂蹈蹎踅蹈蹄蹆蹆蹄蹅踅蹨蹄蹆蹆蹄蹅;->t1()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, L蹈蹄蹆踅蹆蹂踅蹏蹎蹝蹂蹈蹎踅蹈蹄蹆蹆蹄蹅踅蹨蹄蹆蹆蹄蹅;->n3()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    :cond_0
     const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    const/4 p0, 0x0
 
     return p0
 .end method
