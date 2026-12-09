@@ -15,6 +15,27 @@
 .method public static isPoco()Z
     .locals 3
 
+    const-string v0, "ro.product.odm.brand"
+
+    const-string v1, ""
+
+    invoke-static {v0, v1}, Landroid/os/SystemProperties;->get(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "POCO"
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_poco_orig
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_poco_orig
     const-string/jumbo v0, "persist.camera.is_poco"
 
     const/4 v1, -0x1
@@ -1530,7 +1551,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string v0, "6:9248x6936"
+    const-string v0, "2:9248x6944"
 
     return-object v0
 
