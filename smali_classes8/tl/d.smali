@@ -102,6 +102,12 @@
 
     move-result p0
 
+    const/16 v1, 0x154
+
+    invoke-static {p0, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result p0
+
     int-to-long v1, p0
 
     invoke-virtual {v7, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;

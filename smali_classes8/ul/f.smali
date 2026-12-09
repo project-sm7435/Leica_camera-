@@ -791,9 +791,11 @@
 
     invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->setFloatValues([F)V
 
-    new-instance v1, Landroid/view/animation/LinearInterpolator;
+    new-instance v1, Landroid/view/animation/DecelerateInterpolator;
 
-    invoke-direct {v1}, Landroid/view/animation/LinearInterpolator;-><init>()V
+    const v2, 0x40000000
+
+    invoke-direct {v1, v2}, Landroid/view/animation/DecelerateInterpolator;-><init>(F)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
@@ -872,6 +874,8 @@
 
     :cond_9
     :goto_2
+    const-wide/16 v5, 0x154
+
     invoke-virtual {v0, v5, v6}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->getDuration()J
