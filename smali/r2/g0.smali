@@ -5892,37 +5892,18 @@
     goto :goto_2
 
     :cond_2
-    if-nez p4, :cond_3
+    const/16 v0, 0x618
 
-    goto :goto_1
+    if-eqz p3, :cond_3
 
-    :cond_3
-    invoke-interface {p4}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    :cond_4
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {p3, v0}, Lr2/r1$a;->b(I)Z
 
     move-result v3
 
     if-eqz v3, :cond_5
 
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Ljava/lang/Integer;
-
-    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
-
-    move-result v3
-
-    const/16 v4, 0x618
-
-    if-ne v3, v4, :cond_4
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    :cond_3
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
@@ -6143,51 +6124,15 @@
     :cond_11
     const/16 v3, 0x818
 
-    if-nez p4, :cond_12
+    if-eqz p3, :cond_12
 
-    goto :goto_5
+    invoke-virtual {p3, v3}, Lr2/r1$a;->b(I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_15
 
     :cond_12
-    invoke-interface {p4}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    move-result-object v4
-
-    :cond_13
-    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_14
-
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Integer;
-
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
-
-    move-result v5
-
-    if-ne v5, v3, :cond_13
-
-    goto :goto_6
-
-    :cond_14
-    :goto_5
-    invoke-static {p0, v0, p6}, Ll9/h;->v2(IILl9/g;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_15
-
-    invoke-static {v3, p3, p4}, Lr2/g0;->p(ILr2/r1$a;Ljava/util/List;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_15
-
-    :goto_6
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p0
