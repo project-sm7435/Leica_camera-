@@ -623,7 +623,7 @@
 .method public static isDebugOsBuild()Z
     .locals 1
 
-    sget-boolean v0, Lcom/android/camera/log/LogUtil;->DEBUG_OS:Z
+    const/4 v0, 0x0
 
     return v0
 .end method
