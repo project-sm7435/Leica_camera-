@@ -137,15 +137,9 @@
 .end method
 
 .method public support()Z
-    .locals 0
+    .locals 1
 
-    sget-boolean p0, LPe/b;->j:Z
+    const/4 v0, 0x0
 
-    sget-object p0, LPe/b$b;->a:LPe/b;
-
-    invoke-virtual {p0}, LPe/b;->a1()Z
-
-    move-result p0
-
-    return p0
+    return v0
 .end method
