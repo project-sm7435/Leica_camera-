@@ -5105,6 +5105,17 @@
 
     move-result v6
 
+    const/16 v7, 0xa9
+
+    if-lt v1, v7, :cond_cloud_skip
+
+    const/16 v7, 0xae
+
+    if-gt v1, v7, :cond_cloud_skip
+
+    const/4 v6, 0x1
+
+    :cond_cloud_skip
     iget-object v7, v0, Lk6/f;->J:Ll9/i0;
 
     iget-object v12, v7, Ll9/i0;->a:Ll9/j0;

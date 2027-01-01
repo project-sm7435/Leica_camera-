@@ -3877,25 +3877,13 @@
 
     iget-boolean p1, p2, Ll9/j0;->Y1:Z
 
-    if-eqz p1, :cond_1
-
-    sget-object p1, Lp9/a$a;->a:Lp9/b;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/4 p1, 0x0
-
-    new-array p2, p1, [Ljava/lang/Object;
-
-    const-string v0, "MiCameraCompat"
-
-    const-string v1, "applyVideoCloudFilterState true"
-
-    invoke-static {v0, v1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
     sget-object p2, Lia/z0;->Q:Lia/C0;
 
-    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    const/4 p1, 0x0
 
     invoke-static {p0, p2, v0, p1}, Lia/D0;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Lia/C0;Ljava/lang/Object;Z)V
 

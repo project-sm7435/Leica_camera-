@@ -625,19 +625,7 @@
 
     if-eqz p0, :cond_0
 
-    iget-boolean p0, p1, Ll9/j0;->Y1:Z
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x0
-
-    new-array p0, p0, [Ljava/lang/Object;
-
-    const-string p1, "CaptureRequestBuilder"
-
-    const-string v0, "applyVideoCloudFilterState: true"
-
-    invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iget-boolean v0, p1, Ll9/j0;->Y1:Z
 
     sget-object p0, Lia/z0;->Q:Lia/C0;
 
@@ -645,7 +633,9 @@
 
     invoke-static {p0, p1}, Lwv/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
 
     invoke-virtual {p2, p0, p1}, Lma/d0;->i(Lia/C0;Ljava/lang/Object;)V
 
